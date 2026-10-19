@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -529,7 +529,7 @@ window.Quarto = {
 </section>
 <section id="definitions" class="level2" data-number="1.3">
 <h2 data-number="1.3" class="anchored" data-anchor-id="definitions"><span class="header-section-number">1.3</span> Definitions</h2>
-<p>Potential field methods are fundamental in geophysics for studying Earth’s subsurface using measurements of physical fields like gravity and magnetism. These methods often rely on solving <strong>potential field equations</strong> to interpret subsurface structures or properties.</p>
+<!-- Potential field methods are fundamental in geophysics for studying Earth's subsurface using measurements of physical fields like gravity and magnetism. These methods often rely on solving __potential field equations__ to interpret subsurface structures or properties. -->
 <section id="the-scalar-potential-function" class="level3" data-number="1.3.1">
 <h3 data-number="1.3.1" class="anchored" data-anchor-id="the-scalar-potential-function"><span class="header-section-number">1.3.1</span> The Scalar Potential Function</h3>
 <ul>
@@ -538,7 +538,7 @@ window.Quarto = {
 \mathbf{F}(\mathbf{r}) = -\grad \Phi(\mathbf{r})
 \]</span> where <span class="math inline">\(\mathbf{F}(\mathbf{r})\)</span> represents the force field (e.g., gravitational or magnetic), and <span class="math inline">\(\grad \Phi(\mathbf{r})\)</span> is the gradient of the potential function. <span class="math inline">\(\mathbf{F}(\mathbf{r})\)</span> is also called gradient field or conservative vector field.</p></li>
 <li><p><strong>Gravitational Potential</strong> <span class="math inline">\(\Phi_g\)</span>: The gravitational potential <span class="math inline">\(\Phi_g\)</span> at a point <span class="math inline">\(\mathbf{r}\)</span> due to a mass distribution <span class="math inline">\(\rho(\mathbf{r})\)</span> is given by: <span class="math display">\[
-\Phi_g(\mathbf{r}) = f \int_V \frac{\rho(\mathbf{r'})}{|\mathbf{r} - \mathbf{r'}|} \dd V'
+\Phi_g(\mathbf{r}) = -f \int_V \frac{\rho(\mathbf{r'})}{|\mathbf{r} - \mathbf{r'}|} \dd V'
 \]</span> where <span class="math inline">\(f\)</span> is the gravitational constant, <span class="math inline">\(\rho(\mathbf{r'})\)</span> is the density at point <span class="math inline">\(\mathbf{r'}\)</span>, and <span class="math inline">\(\dd V'\)</span> is the volume element.</p></li>
 <li><p><strong>Magnetic Scalar Potential</strong> <span class="math inline">\(\Phi_m\)</span>: In the absence of currents, the magnetic field <span class="math inline">\(\mathbf{B}\)</span> can be represented by a magnetic scalar potential: <span class="math display">\[
 \mathbf{B} = -\grad \Phi_m
@@ -559,11 +559,11 @@ window.Quarto = {
 <li>When sources are present (mass or magnetization), the potential satisfies <strong>Poisson’s equation</strong>:
 <ul>
 <li><strong>Gravitational Potential</strong>: <span class="math display">\[
-\laplacian \Phi_g = 4\pi f \rho
+-\laplacian \Phi_g = 4\pi f \rho
 \]</span></li>
 <li><strong>Magnetic Potential</strong>: <span class="math display">\[
-\laplacian \Phi_m = -\mu_0 \div \mathbf{M}
-\]</span> where <span class="math inline">\(\rho\)</span> is the density, <span class="math inline">\(\mu_0\)</span> is the magnetic permeability, and <span class="math inline">\(\mathbf{M}\)</span> is the magnetization.</li>
+-\laplacian \Phi_m = \mu_0 \div \mathbf{M}
+\]</span> where <span class="math inline">\(\rho\)</span> is the density, <span class="math inline">\(\mu_0\)</span> is the free-space magnetic permeability, and <span class="math inline">\(\mathbf{M}\)</span> is the magnetization.</li>
 </ul></li>
 </ul>
 </section>
@@ -573,9 +573,9 @@ window.Quarto = {
 <li>Solutions to the potential field equations must satisfy boundary conditions that depend on the physical properties of the medium and the field.
 <ul>
 <li>For gravity, the potential at infinity often approaches zero: <span class="math display">\[
-\Phi_g(\infty) = 0
+\Phi_g(\mathbf{r}) = 0 \quad \text{as } |\mathbf{r}| \to \infty
 \]</span></li>
-<li>For the magnetic field, the tangential components of <span class="math inline">\(\mathbf{B}\)</span> and normal components of <span class="math inline">\(\mathbf{H}\)</span> must be continuous across boundaries.</li>
+<li>For the magnetic field, the tangential components of <span class="math inline">\(\mathbf{H}\)</span> and normal component of <span class="math inline">\(\mathbf{B}\)</span> are continuous across boundaries.</li>
 </ul></li>
 </ul>
 </section>
@@ -620,8 +620,8 @@ window.Quarto = {
 <li><strong>Gravitational Field</strong>: <span class="math inline">\(\mathbf{g} = -\grad \Phi_g\)</span></li>
 <li><strong>Magnetic Field</strong>: <span class="math inline">\(\mathbf{B} = -\grad \Phi_m\)</span></li>
 <li><strong>Laplace’s Equation</strong>: <span class="math inline">\(\laplacian \Phi = 0\)</span></li>
-<li><strong>Poisson’s Equation</strong> (gravity): <span class="math inline">\(\laplacian \Phi_g = 4\pi f \rho\)</span></li>
-<li><strong>Poisson’s Equation</strong> (magnetic): <span class="math inline">\(\laplacian \Phi_m = -\mu_0 \div \mathbf{M}\)</span></li>
+<li><strong>Poisson’s Equation</strong> (gravity): <span class="math inline">\(-\laplacian \Phi_g = 4\pi f \rho\)</span></li>
+<li><strong>Poisson’s Equation</strong> (magnetic): <span class="math inline">\(-\laplacian \Phi_m = \mu_0 \div \mathbf{M}\)</span></li>
 </ul>
 <p>These general formulations provide a robust theoretical framework for potential field methods in geophysics.</p>
 

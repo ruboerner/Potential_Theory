@@ -48,7 +48,7 @@ Vector fields can be visualized by arrows or field lines.
 
 ## Definitions
 
-Potential field methods are fundamental in geophysics for studying Earth's subsurface using measurements of physical fields like gravity and magnetism. These methods often rely on solving __potential field equations__ to interpret subsurface structures or properties.
+<!-- Potential field methods are fundamental in geophysics for studying Earth's subsurface using measurements of physical fields like gravity and magnetism. These methods often rely on solving __potential field equations__ to interpret subsurface structures or properties. -->
 
 ### The Scalar Potential Function
 
@@ -62,7 +62,7 @@ Potential field methods are fundamental in geophysics for studying Earth's subsu
 
    - **Gravitational Potential** $\Phi_g$: The gravitational potential $\Phi_g$ at a point $\mathbf{r}$ due to a mass distribution $\rho(\mathbf{r})$ is given by:
      $$
-     \Phi_g(\mathbf{r}) = f \int_V \frac{\rho(\mathbf{r'})}{|\mathbf{r} - \mathbf{r'}|} \dd V'
+     \Phi_g(\mathbf{r}) = -f \int_V \frac{\rho(\mathbf{r'})}{|\mathbf{r} - \mathbf{r'}|} \dd V'
      $$
      where $f$ is the gravitational constant, $\rho(\mathbf{r'})$ is the density at point $\mathbf{r'}$, and $\dd V'$ is the volume element.
 
@@ -84,21 +84,21 @@ Potential field methods are fundamental in geophysics for studying Earth's subsu
    - When sources are present (mass or magnetization), the potential satisfies **Poisson’s equation**:
      - **Gravitational Potential**:
        $$
-       \laplacian \Phi_g = 4\pi f \rho
+       -\laplacian \Phi_g = 4\pi f \rho
        $$
      - **Magnetic Potential**:
        $$
-       \laplacian \Phi_m = -\mu_0 \div \mathbf{M}
+       -\laplacian \Phi_m = \mu_0 \div \mathbf{M}
        $$
-     where $\rho$ is the density, $\mu_0$ is the magnetic permeability, and $\mathbf{M}$ is the magnetization.
+     where $\rho$ is the density, $\mu_0$ is the free-space magnetic permeability, and $\mathbf{M}$ is the magnetization.
 
 ### Boundary Conditions
    - Solutions to the potential field equations must satisfy boundary conditions that depend on the physical properties of the medium and the field.
      - For gravity, the potential at infinity often approaches zero:
        $$
-       \Phi_g(\infty) = 0
+       \Phi_g(\mathbf{r}) = 0 \quad \text{as } |\mathbf{r}| \to \infty
        $$
-     - For the magnetic field, the tangential components of $\mathbf{B}$ and normal components of $\mathbf{H}$ must be continuous across boundaries.
+     - For the magnetic field, the tangential components of $\mathbf{H}$ and normal component of $\mathbf{B}$ are continuous across boundaries.
 
 ### Green's Function and the Inverse Problem
    - **Green’s Function**: For solving Poisson’s or Laplace’s equation in a specific geometry, Green’s functions are often used to represent the solution in terms of the source distribution.
@@ -134,8 +134,8 @@ Potential field methods are fundamental in geophysics for studying Earth's subsu
 - **Gravitational Field**: $\mathbf{g} = -\grad \Phi_g$
 - **Magnetic Field**: $\mathbf{B} = -\grad \Phi_m$
 - **Laplace's Equation**: $\laplacian \Phi = 0$
-- **Poisson's Equation** (gravity): $\laplacian \Phi_g = 4\pi f \rho$
-- **Poisson's Equation** (magnetic): $\laplacian \Phi_m = -\mu_0 \div \mathbf{M}$
+- **Poisson's Equation** (gravity): $-\laplacian \Phi_g = 4\pi f \rho$
+- **Poisson's Equation** (magnetic): $-\laplacian \Phi_m = \mu_0 \div \mathbf{M}$
 
 These general formulations provide a robust theoretical framework for potential field methods in geophysics.
 
