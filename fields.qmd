@@ -11,9 +11,22 @@ code-fold: false
 ## Potential fields
 
 ### Definition of a vector field
-A vector field $\vb  F : \mathbb R^n \mapsto \mathbb R^n$ defined on a subset $\Omega \subset \mathbb R^n$ assigns to each point $\vb x \in \mathbb R^n$ a vector $\vb F(\vb x) \in \Omega$.
+<!-- A vector field $\vb  F : \mathbb R^n \mapsto \mathbb R^n$ defined on a subset $\Omega \subset \mathbb R^n$ assigns to each point $\vb x \in \mathbb R^n$ a vector $\vb F(\vb x) \in \Omega$. -->
+A **vector field** on a domain $\Omega\subseteq\mathbb R^n$ is a function
+$$
+\mathbf F:\Omega\to\mathbb R^n
+$$
+that assigns a vector $\mathbf F(\mathbf x)\in\mathbb R^n$ to each point $\mathbf x\in\Omega$.
 
-A vector field $\vb F$ is a _potential_ or _conservative vector field_ if and only if there exists a scalar field $\Phi: \mathbb R^n \mapsto \mathbb R$ such that it holds $\vb F (\vb x) = \grad \Phi(\vb x)$.
+<!-- A vector field $\vb F$ is a _potential_ or _conservative vector field_ if and only if there exists a scalar field $\Phi: \mathbb R^n \mapsto \mathbb R$ such that it holds $\vb F (\vb x) = \grad \Phi(\vb x)$. -->
+
+A vector field $\vb F:\Omega\to\mathbb R^n$ is called a _conservative vector field_ (or _potential field_) if there exists a differentiable scalar function $\Phi:\Omega\to\mathbb R$ such that
+
+$$
+\vb F(\vb x)=\grad\Phi(\vb x)
+$$
+
+for all $\vb x\in\Omega$. The function $\Phi$ is called a **scalar potential** of $\vb F$.
 
 ### Equivalent properties of conservative fields
 - The line integral $\int_C$ along any curve $C$ within the field only depends on the start and the end points, but not on the path between them (_path independence_)

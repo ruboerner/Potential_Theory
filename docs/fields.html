@@ -533,8 +533,16 @@ window.Quarto = {
 <h2 data-number="2.1" class="anchored" data-anchor-id="potential-fields"><span class="header-section-number">2.1</span> Potential fields</h2>
 <section id="definition-of-a-vector-field" class="level3" data-number="2.1.1">
 <h3 data-number="2.1.1" class="anchored" data-anchor-id="definition-of-a-vector-field"><span class="header-section-number">2.1.1</span> Definition of a vector field</h3>
-<p>A vector field <span class="math inline">\(\vb  F : \mathbb R^n \mapsto \mathbb R^n\)</span> defined on a subset <span class="math inline">\(\Omega \subset \mathbb R^n\)</span> assigns to each point <span class="math inline">\(\vb x \in \mathbb R^n\)</span> a vector <span class="math inline">\(\vb F(\vb x) \in \Omega\)</span>.</p>
-<p>A vector field <span class="math inline">\(\vb F\)</span> is a <em>potential</em> or <em>conservative vector field</em> if and only if there exists a scalar field <span class="math inline">\(\Phi: \mathbb R^n \mapsto \mathbb R\)</span> such that it holds <span class="math inline">\(\vb F (\vb x) = \grad \Phi(\vb x)\)</span>.</p>
+<!-- A vector field $\vb  F : \mathbb R^n \mapsto \mathbb R^n$ defined on a subset $\Omega \subset \mathbb R^n$ assigns to each point $\vb x \in \mathbb R^n$ a vector $\vb F(\vb x) \in \Omega$. -->
+<p>A <strong>vector field</strong> on a domain <span class="math inline">\(\Omega\subseteq\mathbb R^n\)</span> is a function <span class="math display">\[
+\mathbf F:\Omega\to\mathbb R^n
+\]</span> that assigns a vector <span class="math inline">\(\mathbf F(\mathbf x)\in\mathbb R^n\)</span> to each point <span class="math inline">\(\mathbf x\in\Omega\)</span>.</p>
+<!-- A vector field $\vb F$ is a _potential_ or _conservative vector field_ if and only if there exists a scalar field $\Phi: \mathbb R^n \mapsto \mathbb R$ such that it holds $\vb F (\vb x) = \grad \Phi(\vb x)$. -->
+<p>A vector field <span class="math inline">\(\vb F:\Omega\to\mathbb R^n\)</span> is called a <em>conservative vector field</em> (or <em>potential field</em>) if there exists a differentiable scalar function <span class="math inline">\(\Phi:\Omega\to\mathbb R\)</span> such that</p>
+<p><span class="math display">\[
+\vb F(\vb x)=\grad\Phi(\vb x)
+\]</span></p>
+<p>for all <span class="math inline">\(\vb x\in\Omega\)</span>. The function <span class="math inline">\(\Phi\)</span> is called a <strong>scalar potential</strong> of <span class="math inline">\(\vb F\)</span>.</p>
 </section>
 <section id="equivalent-properties-of-conservative-fields" class="level3" data-number="2.1.2">
 <h3 data-number="2.1.2" class="anchored" data-anchor-id="equivalent-properties-of-conservative-fields"><span class="header-section-number">2.1.2</span> Equivalent properties of conservative fields</h3>
@@ -718,7 +726,7 @@ x = \abs{\vb x} = \langle \vb x , \vb x  \rangle^{1/2}
 <li>The desired solution is <code>y(x)</code></li>
 <li>Boundary conditions can be enforced by the values following the keyword <code>ics</code>. In the example, <code>y(0)=1</code> and <code>y(1)=0</code>.</li>
 </ul>
-<div id="f0b926de" class="cell" data-execution_count="1">
+<div id="f0b926de" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Show the code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sympy <span class="im">import</span> Function, dsolve, diff, cos, sin</span>
