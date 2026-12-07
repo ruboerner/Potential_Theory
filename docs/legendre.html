@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./spherical-intro.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -119,17 +140,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./legendre.html"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Legendre Polynomials</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./legendre.html"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Legendre Polynomials</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -140,7 +161,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -167,13 +188,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -184,13 +202,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link">
@@ -237,13 +252,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link">
@@ -284,13 +296,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -301,13 +310,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -330,13 +336,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -371,13 +374,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -452,7 +452,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -475,9 +475,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./legendre.html"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Legendre Polynomials</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./legendre.html"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Legendre Polynomials</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Legendre Polynomials</span></h1>
 </div>
@@ -496,7 +496,7 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled" title="Learning objectives">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -528,30 +528,20 @@ Figure&nbsp;21.1: Point mass displaced from the origin
 </figcaption>
 </figure>
 </div>
-<p>The potential at <span class="math inline">\(\mathbf{r}\)</span> due to a point mass <span class="math inline">\(m\)</span> at <span class="math inline">\(\mathbf{r}'\)</span> is given by: <span class="math display">\[
-V(\mathbf{r}) = -f \frac{m}{|\mathbf{r} - \mathbf{r}'|}.
-\]</span></p>
+<p>The potential at <span class="math inline">\(\mathbf{r}\)</span> due to a point mass <span class="math inline">\(m\)</span> at <span class="math inline">\(\mathbf{r}'\)</span> is given by: <span class="math display">\[V(\mathbf{r}) = -f \frac{m}{|\mathbf{r} - \mathbf{r}'|}.\]</span></p>
 <p>Suppose the point mass is slightly displaced to <span class="math inline">\(\mathbf{r}' = (0, 0, s)^\top\)</span> along the <span class="math inline">\(z\)</span>-axis.</p>
 <section id="expansion-of-the-term-1mathbfr---mathbfr" class="level3" data-number="21.1.1">
 <h3 data-number="21.1.1" class="anchored" data-anchor-id="expansion-of-the-term-1mathbfr---mathbfr"><span class="header-section-number">21.1.1</span> Expansion of the term <span class="math inline">\(1/|\mathbf{r} - \mathbf{r}'|\)</span></h3>
 <p>The frequently occurring term <span class="math inline">\(1/|\mathbf{r} - \mathbf{r}'|\)</span> can be expanded into a power series when <span class="math inline">\(|\mathbf{r}'| \ll |\mathbf{r}|\)</span>.</p>
 <p>Let <span class="math inline">\(\mathbf{r} = (x, y, z)^\top\)</span> (observation point) and <span class="math inline">\(\mathbf{r}' = (0, 0, s)^\top\)</span> (source point of the mass). The Euclidean distance between the observation and source points is <span class="math inline">\(q = |\mathbf{r} - \mathbf{r}'|\)</span>.</p>
-<p>Using the magnitudes <span class="math inline">\(r = |\mathbf{r}|\)</span> and <span class="math inline">\(s = |\mathbf{r}'|\)</span>, and applying the <em>law of cosines</em>, we have: <span class="math display">\[
-\frac{1}{q} = f(r, \theta) = \frac{1}{r} \left[1 + \left(\frac{s}{r}\right)^2 - 2 \frac{s}{r} \cos \theta \right]^{-1/2}.
-\]</span></p>
+<p>Using the magnitudes <span class="math inline">\(r = |\mathbf{r}|\)</span> and <span class="math inline">\(s = |\mathbf{r}'|\)</span>, and applying the <em>law of cosines</em>, we have: <span class="math display">\[\frac{1}{q} = f(r, \theta) = \frac{1}{r} \left[1 + \left(\frac{s}{r}\right)^2 - 2 \frac{s}{r} \cos \theta \right]^{-1/2}.\]</span></p>
 </section>
 <section id="binomial-expansion-for-small-displacements" class="level3" data-number="21.1.2">
 <h3 data-number="21.1.2" class="anchored" data-anchor-id="binomial-expansion-for-small-displacements"><span class="header-section-number">21.1.2</span> Binomial Expansion for Small Displacements</h3>
-<p>For a small displacement of the source point away from the origin, i.e., for <span class="math inline">\(s \ll r\)</span>, the function <span class="math inline">\(f(r, \theta)\)</span> can be expanded as a <em>binomial series</em> <span class="math display">\[
-f(r, \theta) = \frac{1}{r} (1 + b)^{-1/2} = \frac{1}{r} \sum_{n=0}^\infty \binom{-1/2}{n} b^n,
-\]</span> where <span class="math display">\[
-b = \left(\frac{s}{r}\right)^2 - 2 \frac{s}{r} \cos \theta, \quad |b| &lt; 1.
-\]</span></p>
-<p>Rearranging the series in powers of <span class="math inline">\(\frac{s}{r}\)</span> gives <span class="math display">\[
-f(r, \theta) = \frac{1}{r} \sum_{n=0}^\infty \left(\frac{s}{r} \right)^n P_n(\cos \theta).
-\]</span></p>
+<p>For a small displacement of the source point away from the origin, i.e., for <span class="math inline">\(s \ll r\)</span>, the function <span class="math inline">\(f(r, \theta)\)</span> can be expanded as a <em>binomial series</em> <span class="math display">\[f(r, \theta) = \frac{1}{r} (1 + b)^{-1/2} = \frac{1}{r} \sum_{n=0}^\infty \binom{-1/2}{n} b^n,\]</span> where <span class="math display">\[b = \left(\frac{s}{r}\right)^2 - 2 \frac{s}{r} \cos \theta, \quad |b| &lt; 1.\]</span></p>
+<p>Rearranging the series in powers of <span class="math inline">\(\frac{s}{r}\)</span> gives <span class="math display">\[f(r, \theta) = \frac{1}{r} \sum_{n=0}^\infty \left(\frac{s}{r} \right)^n P_n(\cos \theta).\]</span></p>
 <p>The <span class="math inline">\(P_n(\cos \theta)\)</span> are polynomials of degree <span class="math inline">\(n\)</span> in <span class="math inline">\(\cos \theta\)</span>. They are known as <em>Legendre Polynomials</em> or <em>zonal spherical harmonics</em>. Since they are independent of the azimuthal angle <span class="math inline">\(\varphi\)</span>, they have constant values over spherical zones (<span class="math inline">\(\theta = \text{const}\)</span>).</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Legendre polynomials">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -562,10 +552,8 @@ f(r, \theta) = \frac{1}{r} \sum_{n=0}^\infty \left(\frac{s}{r} \right)^n P_n(\co
 </div>
 <div class="callout-body-container callout-body">
 <p>The Legendre polynomials can also be defined as the coefficients in a formal expansion in powers of <span class="math inline">\(t\)</span> of the generating function <span class="math inline">\(G(x,t)\)</span></p>
-<p><span class="math display">\[
-G(x,t) = \frac{1}{\sqrt{1 - 2tx + t^2}} = \sum\limits_{n=0}^\infty
-P_n(x) t^{n}.
-\]</span> The coefficient of <span class="math inline">\(t^n\)</span> is a polynomial in <span class="math inline">\(x\)</span> of degree <span class="math inline">\(n\)</span> with <span class="math inline">\(|x| \le 1\)</span>.</p>
+<p><span class="math display">\[G(x,t) = \frac{1}{\sqrt{1 - 2tx + t^2}} = \sum\limits_{n=0}^\infty
+P_n(x) t^{n}.\]</span> The coefficient of <span class="math inline">\(t^n\)</span> is a polynomial in <span class="math inline">\(x\)</span> of degree <span class="math inline">\(n\)</span> with <span class="math inline">\(|x| \le 1\)</span>.</p>
 <p>The entire family <span class="math inline">\(P_{n}(x)\)</span> is <strong>generated</strong> by a single closed-form expression. Differentiation, algebraic manipulation, or expansion of <span class="math inline">\(G(x,t)\)</span> produces identities involving all <span class="math inline">\(P_n\)</span> simultaneously.</p>
 <p>The first Legendre polynomials are</p>
 <table class="caption-top table">
@@ -591,34 +579,26 @@ P_n(x) t^{n}.
 </tbody>
 </table>
 <p>Legendre polynomials can be calculated using Rodrigues’ formula</p>
-<p><span class="math display">\[
-P_n(x) = \frac{1}{2^n n!} \frac{\mathrm d^n}{\mathrm dx^n}(x^2 - 1)^n
-\]</span></p>
+<p><span class="math display">\[P_n(x) = \frac{1}{2^n n!} \frac{\mathrm d^n}{\mathrm dx^n}(x^2 - 1)^n\]</span></p>
 </div>
 </div>
 </section>
 <section id="description-of-latitudinal-variations-in-potential" class="level3" data-number="21.1.3">
 <h3 data-number="21.1.3" class="anchored" data-anchor-id="description-of-latitudinal-variations-in-potential"><span class="header-section-number">21.1.3</span> Description of Latitudinal Variations in Potential</h3>
 <p>The superposition of Legendre polynomials describe the latitude-dependent variations of the potential.</p>
-<p>For <span class="math inline">\(r \ll s\)</span>, a similar result is obtained by factoring out <span class="math inline">\(1/s\)</span> <span class="math display">\[
-f(r, \theta) =
+<p>For <span class="math inline">\(r \ll s\)</span>, a similar result is obtained by factoring out <span class="math inline">\(1/s\)</span> <span class="math display">\[f(r, \theta) =
 \begin{cases}
 \dfrac{1}{s} \sum\limits_{n=0}^\infty \left(\dfrac{r}{s}\right)^n P_n(\cos \theta), &amp; r \leq s, \\
 \dfrac{1}{r} \sum\limits_{n=0}^\infty \left(\dfrac{s}{r}\right)^{n} P_n(\cos \theta), &amp; r \geq s.
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 </section>
 <section id="equivalence-of-series-expansions" class="level3" data-number="21.1.4">
 <h3 data-number="21.1.4" class="anchored" data-anchor-id="equivalence-of-series-expansions"><span class="header-section-number">21.1.4</span> Equivalence of Series Expansions</h3>
-<p>For <span class="math inline">\(r \geq s\)</span>, the series satisfy <span class="math display">\[
-\frac{1}{r} \sum_{n=0}^\infty \left(\frac{s}{r}\right)^n P_n(\cos \theta) = \frac{1}{s} \sum_{n=0}^\infty \left(\frac{s}{r}\right)^{n+1} P_n(\cos \theta).
-\]</span></p>
+<p>For <span class="math inline">\(r \geq s\)</span>, the series satisfy <span class="math display">\[\frac{1}{r} \sum_{n=0}^\infty \left(\frac{s}{r}\right)^n P_n(\cos \theta) = \frac{1}{s} \sum_{n=0}^\infty \left(\frac{s}{r}\right)^{n+1} P_n(\cos \theta).\]</span></p>
 </section>
 <section id="special-case-for-s-0" class="level3" data-number="21.1.5">
 <h3 data-number="21.1.5" class="anchored" data-anchor-id="special-case-for-s-0"><span class="header-section-number">21.1.5</span> Special Case for <span class="math inline">\(s = 0\)</span></h3>
-<p>When <span class="math inline">\(s = 0\)</span>, only the term for <span class="math inline">\(n = 0\)</span> contributes a non-zero value. Thus <span class="math display">\[
-f(r, \theta) = \frac{1}{r}.
-\]</span></p>
+<p>When <span class="math inline">\(s = 0\)</span>, only the term for <span class="math inline">\(n = 0\)</span> contributes a non-zero value. Thus <span class="math display">\[f(r, \theta) = \frac{1}{r}.\]</span></p>
 </section>
 </section>
 <section id="electrostatic-potential" class="level2" data-number="21.2">
@@ -638,62 +618,46 @@ Figure&nbsp;21.2: Electrostatic dipole aligned with the <span class="math inline
 </div>
 <p>The distances between the charges and the observation point are obtained using the <em>law of cosines</em>.</p>
 <ul>
-<li><p>Distance to the charge <span class="math inline">\(+Q\)</span>: <span class="math display">\[
-| \mathbf{r} - \mathbf{r}'| = \sqrt{r^2 + a^2 - 2ar \cos \theta}
-= r \sqrt{1 - 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2}.
-\]</span></p></li>
-<li><p>Using <span class="math inline">\(\cos \theta = -\cos(\pi - \theta)\)</span> (<em>complementary angle</em>), the distance to the charge <span class="math inline">\(-Q\)</span> is: <span class="math display">\[
-| \mathbf{r} + \mathbf{r}'| = \sqrt{r^2 + a^2 + 2ar \cos \theta}
-= r \sqrt{1 + 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2}.
-\]</span></p></li>
+<li><p>Distance to the charge <span class="math inline">\(+Q\)</span>: <span class="math display">\[| \mathbf{r} - \mathbf{r}'| = \sqrt{r^2 + a^2 - 2ar \cos \theta}
+= r \sqrt{1 - 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2}.\]</span></p></li>
+<li><p>Using <span class="math inline">\(\cos \theta = -\cos(\pi - \theta)\)</span> (<em>complementary angle</em>), the distance to the charge <span class="math inline">\(-Q\)</span> is: <span class="math display">\[| \mathbf{r} + \mathbf{r}'| = \sqrt{r^2 + a^2 + 2ar \cos \theta}
+= r \sqrt{1 + 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2}.\]</span></p></li>
 </ul>
 <section id="substitution-into-the-potential" class="level3" data-number="21.2.1">
 <h3 data-number="21.2.1" class="anchored" data-anchor-id="substitution-into-the-potential"><span class="header-section-number">21.2.1</span> Substitution into the Potential</h3>
-<p>Substituting these distances into the potentials: <span class="math display">\[
-U(r) = \frac{Q}{4 \pi \varepsilon r}
+<p>Substituting these distances into the potentials: <span class="math display">\[U(r) = \frac{Q}{4 \pi \varepsilon r}
 \left\{
 \left[1 - 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2
 \right]^{-1/2} -
 \left[1 + 2 \frac{a}{r} \cos \theta + \left( \frac{a}{r} \right)^2
 \right]^{-1/2}
-\right\}.
-\]</span></p>
+\right\}.\]</span></p>
 </section>
 <section id="expansion-using-legendre-polynomials" class="level3" data-number="21.2.2">
 <h3 data-number="21.2.2" class="anchored" data-anchor-id="expansion-using-legendre-polynomials"><span class="header-section-number">21.2.2</span> Expansion Using Legendre Polynomials</h3>
-<p>We apply Legendre polynomials, defined as: <span class="math display">\[
-P_n(x) = \frac{1}{2^n n!} \frac{\mathrm{d}^n}{\mathrm{d}x^n} \left( x^2 - 1 \right)^n,
-\]</span> with <span class="math inline">\(t := \frac{a}{r}\)</span> and <span class="math inline">\(x := \cos \theta\)</span>.</p>
-<p>For <span class="math inline">\(tx := -\frac{a}{r} \cos \theta\)</span>, the sign propagates through <span class="math inline">\(t^n = \left(-\frac{a}{r}\right)^n = (-1)^n \left(\frac{a}{r}\right)^n\)</span>: <span class="math display">\[
-U(r) = \frac{Q}{4 \pi \varepsilon r}
+<p>We apply Legendre polynomials, defined as: <span class="math display">\[P_n(x) = \frac{1}{2^n n!} \frac{\mathrm{d}^n}{\mathrm{d}x^n} \left( x^2 - 1 \right)^n,\]</span> with <span class="math inline">\(t := \frac{a}{r}\)</span> and <span class="math inline">\(x := \cos \theta\)</span>.</p>
+<p>For <span class="math inline">\(tx := -\frac{a}{r} \cos \theta\)</span>, the sign propagates through <span class="math inline">\(t^n = \left(-\frac{a}{r}\right)^n = (-1)^n \left(\frac{a}{r}\right)^n\)</span>: <span class="math display">\[U(r) = \frac{Q}{4 \pi \varepsilon r}
 \left[
 \sum_{n=0}^\infty P_n(\cos \theta) \left( \frac{a}{r} \right)^n -
 \sum_{n=0}^\infty P_n(\cos \theta) (-1)^n \left( \frac{a}{r} \right)^n
-\right].
-\]</span></p>
+\right].\]</span></p>
 </section>
 <section id="simplification" class="level3" data-number="21.2.3">
 <h3 data-number="21.2.3" class="anchored" data-anchor-id="simplification"><span class="header-section-number">21.2.3</span> Simplification</h3>
 <p>Terms with even powers cancel because <span class="math inline">\((-1)^{2n} = 1\)</span>.</p>
-<p>Thus, the potential simplifies to: <span class="math display">\[
-U(r) = \frac{2Q}{4 \pi \varepsilon r}
+<p>Thus, the potential simplifies to: <span class="math display">\[U(r) = \frac{2Q}{4 \pi \varepsilon r}
 \left[
 P_1(\cos \theta) \left( \frac{a}{r} \right) +
 P_3(\cos \theta) \left( \frac{a}{r} \right)^3 + \ldots
-\right].
-\]</span></p>
+\right].\]</span></p>
 <p>For <span class="math inline">\(r \gg a\)</span>, the term with <span class="math inline">\(P_1(\cos \theta)\)</span> dominates.</p>
-<p>This leads to the <em>electric dipole potential</em>: <span class="math display">\[
-U(r) = \frac{2aQ}{4 \pi \varepsilon}
+<p>This leads to the <em>electric dipole potential</em>: <span class="math display">\[U(r) = \frac{2aQ}{4 \pi \varepsilon}
 \cdot
-\frac{P_1(\cos \theta)}{r^2}.
-\]</span></p>
+\frac{P_1(\cos \theta)}{r^2}.\]</span></p>
 </section>
 <section id="legendre-polynomial-for-n-1" class="level3" data-number="21.2.4">
 <h3 data-number="21.2.4" class="anchored" data-anchor-id="legendre-polynomial-for-n-1"><span class="header-section-number">21.2.4</span> Legendre Polynomial for <span class="math inline">\(n = 1\)</span></h3>
-<p>The Legendre polynomial of degree <span class="math inline">\(n=1\)</span> is: <span class="math display">\[
-P_1(\cos \theta) = \cos \theta.
-\]</span></p>
+<p>The Legendre polynomial of degree <span class="math inline">\(n=1\)</span> is: <span class="math display">\[P_1(\cos \theta) = \cos \theta.\]</span></p>
 <p>This corresponds to the equation (with the <em>electric dipole moment</em> <span class="math inline">\(p = 2aQ\)</span>) derived using the <a href="./electricaldipole.html">electric dipole and the superposition principle</a>.</p>
 
 
@@ -775,11 +739,34 @@ P_1(\cos \theta) = \cos \theta.
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -788,8 +775,72 @@ P_1(\cos \theta) = \cos \theta.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -803,6 +854,7 @@ P_1(\cos \theta) = \cos \theta.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -965,44 +1017,54 @@ P_1(\cos \theta) = \cos \theta.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1101,7 +1163,10 @@ P_1(\cos \theta) = \cos \theta.
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./spherical-intro.html" class="pagination-link" aria-label="Introduction to Spherical Harmonic Analysis">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Introduction to Spherical Harmonic Analysis</span></span>

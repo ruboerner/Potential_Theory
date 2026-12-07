@@ -9,12 +9,12 @@ book:
   title: "Theory of Potential Field Methods in Geophysics"
   author: "Dr. Ralph-Uwe Börner"
   date: today
-  announcement: 
-    icon: info-circle
-    dismissable: true
-    content: "**New**: Chapters on Boundary Value Problems added."
-    type: primary
-    position: below-navbar
+  # announcement: 
+  #   icon: info-circle
+  #   dismissable: true
+  #   content: "**New**: Chapters on Boundary Value Problems added."
+  #   type: primary
+  #   position: below-navbar
   chapters: 
     - index.qmd
     - intro.qmd
@@ -85,6 +85,18 @@ format:
     code-fold: true
     code-summary: "Show the code"
     html-math-method: mathjax
+    # include-in-header:
+    #   - text: |
+    #       <script>
+    #       window.MathJax = {
+    #         loader: {
+    #           load: ['[tex]/physics']
+    #         },
+    #         tex: {
+    #           packages: {'[+]': ['physics']}
+    #         }
+    #       };
+    #       </script>
     include-in-header:
       - text: |
           <script>

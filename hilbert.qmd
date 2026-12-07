@@ -298,9 +298,9 @@ $$
 \end{cases}
 $$
 
-The Hilbert transform has the effect of shifting the phase of the negative wavenumber components of the signal by +90$\textdegree$ and the phase of the positive wavenumber components by -90$\textdegree$.
+The Hilbert transform has the effect of shifting the phase of the negative wavenumber components of the signal by +90$^\circ$ and the phase of the positive wavenumber components by -90$^\circ$.
 
-When applied twice, the phase of the negative and positive wavenumber components are shifted by +180$\textdegree$ and -180$\textdegree$, resp., which are equivalent amounts. The signal is negated, because
+When applied twice, the phase of the negative and positive wavenumber components are shifted by +180$^\circ$ and -180$^\circ$, resp., which are equivalent amounts. The signal is negated, because
 $$
 (\Phi_H(k))^2 = e^{\pm i \pi} = -1 \qfor k \ne 0.
 $$

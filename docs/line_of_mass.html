@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -81,6 +81,26 @@ div.csl-right-inline {
 }
 div.csl-indent {
   margin-left: 2em;
+}@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
 }</style>
 
 
@@ -95,14 +115,15 @@ div.csl-indent {
 <link href="./circular_disc.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -174,17 +195,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating slimcontent quarto-light">
+<body class="nav-sidebar floating slimcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./line_of_mass.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">2-D mass distributions</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./line_of_mass.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">2-D mass distributions</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -195,7 +216,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -222,13 +243,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -239,13 +257,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link">
@@ -292,13 +307,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link active">
@@ -339,13 +351,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -356,13 +365,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -385,13 +391,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -426,13 +429,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -507,7 +507,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -518,9 +518,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content page-columns page-full" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./line_of_mass.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">2-D mass distributions</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./line_of_mass.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">2-D mass distributions</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">2-D mass distributions</span></h1>
 </div>
@@ -557,14 +557,10 @@ Figure&nbsp;10.1: An infinite horizontal line of mass.
 </figure>
 </div>
 <p>For an <span class="math inline">\(x\)</span>-directed straight wire of density <span class="math inline">\(\rho_L\)</span> we obtain for the gravitational attraction in the plane <span class="math inline">\(x=0\)</span></p>
-<p><span id="eq-attraction-line"><span class="math display">\[
-\vb g(0, y, z) = f \rho_L \int\limits_{x'=-\infty}^\infty \grad \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} \, \dd x'
-\tag{10.1}\]</span></span></p>
+<p><span id="eq-attraction-line"><span class="math display">\[\vb g(0, y, z) = f \rho_L \int\limits_{x'=-\infty}^\infty \grad \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} \, \dd x' \tag{10.1}\]</span></span></p>
 <p><em>SymPy</em> is a Python library for symbolic mathematics. It yields the following result for the <span class="math inline">\(z\)</span>-component of <span class="math inline">\(\mathbf g\)</span>, i.e.,</p>
-<p><span class="math display">\[
-g_z(0, y, z) = \mathbf g \cdot \mathbf e_z =  f \rho_L \int\limits_{x'=-\infty}^\infty \frac{\partial}{\partial z} \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} \, \dd x'
-\]</span></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Integration by substitution">
+<p><span class="math display">\[g_z(0, y, z) = \mathbf g \cdot \mathbf e_z =  f \rho_L \int\limits_{x'=-\infty}^\infty \frac{\partial}{\partial z} \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} \, \dd x'\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -575,37 +571,25 @@ g_z(0, y, z) = \mathbf g \cdot \mathbf e_z =  f \rho_L \int\limits_{x'=-\infty}^
 </div>
 <div class="callout-body-container callout-body">
 <p>We solve this problem as follows:</p>
-<p>The <span class="math inline">\(z\)</span>-derivative of the integrand is <span class="math display">\[
-\pdv{}{z} \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} = - \frac{z - z'}{\sqrt{x'^2 + (y - y')^2 + (z - z')^2}^3}
-\]</span> With the substitution <span class="math display">\[
-x' = \sqrt{(y - y')^2 + (z - z')^2} \tan\alpha
-\]</span> we get <span class="math display">\[
-\begin{align}
+<p>The <span class="math inline">\(z\)</span>-derivative of the integrand is <span class="math display">\[\pdv{}{z} \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} = - \frac{z - z'}{\sqrt{x'^2 + (y - y')^2 + (z - z')^2}^3}\]</span> With the substitution <span class="math display">\[x' = \sqrt{(y - y')^2 + (z - z')^2} \tan\alpha\]</span> we get <span class="math display">\[\begin{align}
 \dd x' &amp; =  \sqrt{(y - y')^2 + (z - z')^2} (1 + \tan^2\alpha) \dd \alpha \\
 &amp; = \sqrt{(y - y')^2 + (z - z')^2} \frac{ 1 }{ \cos^2\alpha} \dd \alpha
-\end{align}
-\]</span></p>
-<p>So, <span class="math display">\[
-\begin{align}
+\end{align}\]</span></p>
+<p>So, <span class="math display">\[\begin{align}
 g(y,z) &amp; = f \rho_L \int\limits_{x'=-\infty}^\infty \frac{\partial}{\partial z} \frac{1}{\sqrt{{x'}^2 + (y - y')^2 + (z - z')^2}} \, \dd x' \\
 &amp; = -f \rho_L \int\limits_{x'=-\infty}^\infty\frac{z - z'}{\sqrt{x'^2 + (y - y')^2 + (z - z')^2}^3} \, \dd x' \\
-\end{align}
-\]</span></p>
-<p>After substitution we see that the integrand gets <span class="math display">\[
-\begin{align}
+\end{align}\]</span></p>
+<p>After substitution we see that the integrand gets <span class="math display">\[\begin{align}
 -\frac{  (z-z') \sqrt{(y - y')^2 + (z - z')^2} (1 + \tan^2\alpha)}{\sqrt{ ((y - y')^2 + (z - z')^2) \tan^2\alpha + (y - y')^2 + (z - z')^2   }^3 } = \\
 - \frac{ (z-z') }{(y - y')^2 + (z - z')^2 } \frac{ 1 + \tan^2 \alpha }{ \sqrt{ 1 + \tan^2 \alpha }^3} = \\
 - \frac{ (z-z') }{(y - y')^2 + (z - z')^2 } \frac{ 1 }{ \sqrt{ 1 + \tan^2 \alpha } } = \\
 - \frac{ (z-z') }{(y - y')^2 + (z - z')^2 } \cos\alpha
-\end{align}
-\]</span></p>
+\end{align}\]</span></p>
 <p>which finally yields</p>
-<p><span class="math display">\[
-\begin{align}
+<p><span class="math display">\[\begin{align}
 g(y,z) &amp; = -f \rho_L \frac{ z-z' }{(y - y')^2 + (z - z')^2 } \underbrace{\int\limits_{-\pi/2}^{\pi/2} \cos\alpha \, \dd \alpha}_{=2} \\
 &amp; = -2f \rho_L \frac{ z-z' }{(y - y')^2 + (z - z')^2 }
-\end{align}
-\]</span></p>
+\end{align}\]</span></p>
 </div>
 </div>
 <div id="9e9fb56d" class="cell" data-execution_count="2">
@@ -628,35 +612,21 @@ g(y,z) &amp; = -f \rho_L \frac{ z-z' }{(y - y')^2 + (z - z')^2 } \underbrace{\in
 </div>
 </div>
 <p>We recognize that</p>
-<p><span class="math display">\[
-g_z(y,z) = - 2 f \rho_L \frac{z - z'}{(y - y')^2 + (z - z')^2}
-\]</span></p>
+<p><span class="math display">\[g_z(y,z) = - 2 f \rho_L \frac{z - z'}{(y - y')^2 + (z - z')^2}\]</span></p>
 <p>The attraction of the infinite line of mass is inversely proportional to the distance from the line to the point of observation.</p>
 <p>The interesting point is here that the numerator is the derivative of the denominator, i.e.,</p>
-<p><span class="math display">\[
-f'(z) = 2(z - z')
-\]</span></p>
+<p><span class="math display">\[f'(z) = 2(z - z')\]</span></p>
 <p>and</p>
-<p><span class="math display">\[
-f(z) = (y - y')^2 + (z - z')^2
-\]</span></p>
+<p><span class="math display">\[f(z) = (y - y')^2 + (z - z')^2\]</span></p>
 <p>With the <em>logarithmic derivative</em></p>
-<p><span class="math display">\[
-\int \frac{f'(z)}{f(z)} \dd z = \ln f(z) + C
-\]</span></p>
+<p><span class="math display">\[\int \frac{f'(z)}{f(z)} \dd z = \ln f(z) + C\]</span></p>
 <p>we obtain the <em>logarithmic potential</em> by integrating with respect to <span class="math inline">\(z\)</span>, which yields</p>
-<p><span class="math display">\[
-V(y,z) = -2 f \rho_L \ln \sqrt{(y - y')^2 + (z - z')^2} + C
-\]</span></p>
+<p><span class="math display">\[V(y,z) = -2 f \rho_L \ln \sqrt{(y - y')^2 + (z - z')^2} + C\]</span></p>
 <p>or</p>
 
 <div class="no-row-height column-margin column-container"><div class="">
-<p><span class="math display">\[
-\ln r^2 = 2 \ln r \]</span> <span class="math display">\[ \ln r = -\ln \frac{1}{r}
-\]</span></p>
-</div></div><p><span class="math display">\[
-V(y,z) = 2 f \rho_L \ln \frac{1}{r}
-\]</span></p>
+<p><span class="math display">\[\ln r^2 = 2 \ln r\]</span> <span class="math display">\[\ln r = -\ln \frac{1}{r}\]</span></p>
+</div></div><p><span class="math display">\[V(y,z) = 2 f \rho_L \ln \frac{1}{r}\]</span></p>
 <p>Note that we have set <span class="math inline">\(C = 0 = 2 f \rho_L \ln 1\)</span>.</p>
 <p>Thus, with a proper choice of <span class="math inline">\(C\)</span>, we can shift the potential such that <span class="math inline">\(V\)</span> takes a desired value at a given distance from the line of mass.</p>
 <p>In our case, the potential is zero at the <em>finite</em> distance of <span class="math inline">\(r=1\)</span>, and not at infinity as it would be the case for finite bodies where <span class="math inline">\(V \sim 1/r\)</span>. In the 2-D case, the masses extend to infinity.</p>
@@ -699,9 +669,7 @@ V(y,z) = 2 f \rho_L \ln \frac{1}{r}
 <section id="attraction-of-a-plane-lamina" class="level2" data-number="10.2">
 <h2 data-number="10.2" class="anchored" data-anchor-id="attraction-of-a-plane-lamina"><span class="header-section-number">10.2</span> Attraction of a plane lamina</h2>
 <p>The <strong>vertical component</strong> of attraction <span class="math inline">\(\dd g\)</span> due to an element of area <span class="math inline">\(\dd S\)</span> on an infinite horizontal plane lamina with density <span class="math inline">\(\rho\)</span> bounded by the planes <span class="math inline">\(z\)</span> and <span class="math inline">\(z+\mathrm{d}z\)</span> is</p>
-<p><span class="math display">\[
-\mathrm{d}g = f \rho \mathrm{d}z \mathrm{d}\Omega ,
-\]</span></p>
+<p><span class="math display">\[\mathrm{d}g = f \rho \mathrm{d}z \mathrm{d}\Omega ,\]</span></p>
 <p>where <span class="math inline">\(\mathrm{d}\Omega\)</span> is the solid angle subtended at the origin by the area <span class="math inline">\(\mathrm{d}S\)</span> (<a href="#fig-sS-sketch" class="quarto-xref">Figure&nbsp;<span>10.2</span></a>).</p>
 <div id="fig-sS-sketch" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -714,33 +682,19 @@ Figure&nbsp;10.2: Attraction of a surface element <span class="math inline">\(\m
 </figure>
 </div>
 <p>It holds with <span class="math inline">\(\dd m = \rho \dd z \dd S\)</span> that</p>
-<p><span class="math display">\[
-\mathrm{d} g = \frac{ f \dd m }{ r^2} \sin\alpha = \frac{f \rho \dd z \dd S }{r^{2} }\sin \alpha.
-\]</span></p>
-<p>Further, <span class="math display">\[
-\frac{ \dd S \sin\alpha }{r^2 } = \dd \Omega.
-\]</span></p>
+<p><span class="math display">\[\mathrm{d} g = \frac{ f \dd m }{ r^2} \sin\alpha = \frac{f \rho \dd z \dd S }{r^{2} }\sin \alpha.\]</span></p>
+<p>Further, <span class="math display">\[\frac{ \dd S \sin\alpha }{r^2 } = \dd \Omega.\]</span></p>
 <p>is the solid angle subtended at the origin by the area <span class="math inline">\(\dd S\)</span>.</p>
 <p>If we now consider a finite area <span class="math inline">\(S\)</span> of arbitrary shape, the attraction at the origin due to the enclosed mass will be</p>
-<p><span class="math display">\[
-g = f \mathrm{d}z \int _{S} \rho \, \mathrm{d}\Omega
-\]</span></p>
+<p><span class="math display">\[g = f \mathrm{d}z \int _{S} \rho \, \mathrm{d}\Omega\]</span></p>
 <p>or, if <span class="math inline">\(\rho\)</span> is constant over <span class="math inline">\(S\)</span>, this simplifies to</p>
-<p><span class="math display">\[
-g = f \rho \Omega \mathrm{d}z.
-\]</span></p>
+<p><span class="math display">\[g = f \rho \Omega \mathrm{d}z.\]</span></p>
 <p>For a given solid angle <span class="math inline">\(\Omega\)</span>, the attraction of the matter enclosed between two horizontal planes at <span class="math inline">\(z=z_{1}\)</span> and <span class="math inline">\(z=z_{2}\)</span> will be obtained by integrating</p>
-<p><span class="math display">\[
-g = f \Omega \int_{z_{1}}^{z_{2}} \rho \, \mathrm{d}z
-\]</span></p>
+<p><span class="math display">\[g = f \Omega \int_{z_{1}}^{z_{2}} \rho \, \mathrm{d}z\]</span></p>
 <p>an, if <span class="math inline">\(\rho=\mathrm{const.}\)</span>, this becomes</p>
-<p><span class="math display">\[
-g = f \rho \Omega (z_{2} - z_{1})
-\]</span></p>
+<p><span class="math display">\[g = f \rho \Omega (z_{2} - z_{1})\]</span></p>
 <p>For the infinite horizontal plane the solid angle is <span class="math inline">\(2 \pi\)</span>, such that the attraction of an infinite plate will be</p>
-<p><span class="math display">\[
-g = 2 \pi f \rho (z_{2} - z_{1})
-\]</span></p>
+<p><span class="math display">\[g = 2 \pi f \rho (z_{2} - z_{1})\]</span></p>
 <p>which is the vertical attraction of the Bouguer plate of thickness <span class="math inline">\(z_{2} - z_{1}\)</span> and density <span class="math inline">\(\rho\)</span>.</p>
 </section>
 <section id="the-mathrmdthetamathrmdz-solenoid" class="level2" data-number="10.3">
@@ -757,23 +711,13 @@ Figure&nbsp;10.3: Illustration of the <span class="math inline">\(\dd \Theta \dd
 </figure>
 </div>
 <p>The attraction of this strip is proportional to the solid angle subtended at the origin. The solid angle <span class="math inline">\(\mathrm{d}\Omega\)</span> between two planes intersecting at an angle <span class="math inline">\(\mathrm{d}\Theta\)</span> will bear the same ratio to the total solid angle which the plane angle <span class="math inline">\(\mathrm{d}\Theta\)</span> bears to the total plane angle. The total solid angle is the ratio of the surface area of a sphere to the square of its radius, or <span class="math inline">\(4 \pi\)</span>, and the total plane angle is <span class="math inline">\(2 \pi\)</span>. Thus</p>
-<p><span class="math display">\[
-\frac{\mathrm{d}\Omega}{4 \pi} = \frac{\mathrm{d}\Theta}{2 \pi}
-\]</span> or <span class="math display">\[
-\mathrm{d}\Omega = 2 \mathrm{d}\Theta.
-\]</span></p>
+<p><span class="math display">\[\frac{\mathrm{d}\Omega}{4 \pi} = \frac{\mathrm{d}\Theta}{2 \pi}\]</span> or <span class="math display">\[\mathrm{d}\Omega = 2 \mathrm{d}\Theta.\]</span></p>
 <p>Introducing this to the result obtained above gives</p>
-<p><span class="math display">\[
-\mathrm{d}g = 2 f \rho \mathrm{d}\Theta \mathrm{d}z
-\]</span></p>
+<p><span class="math display">\[\mathrm{d}g = 2 f \rho \mathrm{d}\Theta \mathrm{d}z\]</span></p>
 <p>which is the <em>fundamental differential equation of the attraction of a two-dimensional mass</em>. The intersection of the two planes <span class="math inline">\(\Theta\)</span> and <span class="math inline">\(\Theta + \mathrm{d}\Theta\)</span> with the planes <span class="math inline">\(z\)</span> and <span class="math inline">\(z+\mathrm{d}z\)</span> defines an elementary prism or solenoid of infinite length and cross-section <span class="math inline">\(\mathrm{d}\Theta\mathrm{d}z\)</span>. For a finite area in the plane of integration</p>
-<p><span class="math display">\[
-g = 2 f \iint \rho \mathrm{d}\Theta \mathrm{d}z
-\]</span></p>
+<p><span class="math display">\[g = 2 f \iint \rho \mathrm{d}\Theta \mathrm{d}z\]</span></p>
 <p>Around an elementary prism <span class="math inline">\(\mathrm{d}\Theta\mathrm{d}z\)</span> bounded by the lines <span class="math inline">\(\Theta\)</span> and <span class="math inline">\(\Theta + \mathrm{d}\Theta\)</span>, and <span class="math inline">\(z\)</span> and <span class="math inline">\(z+\mathrm{d}z\)</span>, consider the line integral <span class="math inline">\(\oint \Theta \mathrm{d}z\)</span>. Starting at the point <span class="math inline">\((\Theta, z)\)</span> and traversing the circuit in counter-clockwise direction, the resulting integral will be</p>
-<p><span class="math display">\[
-\oint \Theta \mathrm{d}z = 0 + (\Theta + \mathrm{d} \Theta)\mathrm{d}z + 0 - \Theta \mathrm{d}z = \mathrm{d}\Theta \mathrm{d}z.
-\]</span></p>
+<p><span class="math display">\[\oint \Theta \mathrm{d}z = 0 + (\Theta + \mathrm{d} \Theta)\mathrm{d}z + 0 - \Theta \mathrm{d}z = \mathrm{d}\Theta \mathrm{d}z.\]</span></p>
 <p>Note that in this circuit <span class="math inline">\(\dd z\)</span> is zero along the <span class="math inline">\(z\)</span> and <span class="math inline">\(z + \dd z\)</span> sides.</p>
 <div id="fig-umlauf" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -786,22 +730,14 @@ Figure&nbsp;10.4: Sketch of the line integral about a <span class="math inline">
 </figure>
 </div>
 <p>Alternatively one can evaluate the integral</p>
-<p><span class="math display">\[
-\oint z \, \dd \Theta = 0 + (z + \dd z) \dd \Theta + 0 - z \dd \Theta = \dd z \dd \Theta
-\]</span></p>
+<p><span class="math display">\[\oint z \, \dd \Theta = 0 + (z + \dd z) \dd \Theta + 0 - z \dd \Theta = \dd z \dd \Theta\]</span></p>
 <p>Over a finite area <span class="math inline">\(S\)</span> we may evaluate the integral by</p>
-<p><span class="math display">\[
-\iint_{S} \mathrm{d}\Theta \mathrm{d}z = \iint_{S} \left[\oint \Theta \mathrm{d}z \right] =
-\iint_{S} \left[\oint z \, \dd \Theta \right].
-\]</span></p>
+<p><span class="math display">\[\iint_{S} \mathrm{d}\Theta \mathrm{d}z = \iint_{S} \left[\oint \Theta \mathrm{d}z \right] =
+\iint_{S} \left[\oint z \, \dd \Theta \right].\]</span></p>
 <p>When a separate line integral is taken around each of the elementary prisms of the area, each interior part is traversed twice, whereas the exterior parts are traversed but once and always in the same sense. Consequently,</p>
-<p><span class="math display">\[
-\iint_{S} \mathrm{d}\Theta \mathrm{d}z = \oint_{\partial S} \Theta \mathrm{d}z = \oint_{\partial S} z \, \dd \Theta.
-\]</span></p>
+<p><span class="math display">\[\iint_{S} \mathrm{d}\Theta \mathrm{d}z = \oint_{\partial S} \Theta \mathrm{d}z = \oint_{\partial S} z \, \dd \Theta.\]</span></p>
 <p>The attraction of a finite mass of constant density is obtained by</p>
-<p><span class="math display">\[
-g = 2 f \rho \oint_{\partial S} \Theta \mathrm{d}z = 2 f \rho \oint_{\partial S} z \, \dd \Theta.
-\]</span></p>
+<p><span class="math display">\[g = 2 f \rho \oint_{\partial S} \Theta \mathrm{d}z = 2 f \rho \oint_{\partial S} z \, \dd \Theta.\]</span></p>
 <div id="fig-SdS" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-SdS-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -900,11 +836,34 @@ Talwani, M., Worzel, J.L. &amp; Landisman, M., 1959. Rapid gravity computations 
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -913,8 +872,72 @@ Talwani, M., Worzel, J.L. &amp; Landisman, M., 1959. Rapid gravity computations 
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -928,6 +951,7 @@ Talwani, M., Worzel, J.L. &amp; Landisman, M., 1959. Rapid gravity computations 
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1090,44 +1114,54 @@ Talwani, M., Worzel, J.L. &amp; Landisman, M., 1959. Rapid gravity computations 
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1226,7 +1260,10 @@ Talwani, M., Worzel, J.L. &amp; Landisman, M., 1959. Rapid gravity computations 
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./circular_disc.html" class="pagination-link" aria-label="Circular Disc">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Disc</span></span>

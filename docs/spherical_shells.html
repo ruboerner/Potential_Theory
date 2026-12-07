@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -61,7 +61,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -75,14 +95,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="./mass_distribution.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -157,17 +178,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./spherical_shells.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Newton’s shell theorem</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./spherical_shells.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Newton’s shell theorem</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -178,7 +199,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -205,13 +226,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -222,13 +240,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link">
@@ -275,13 +290,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link">
@@ -322,13 +334,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -339,13 +348,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -368,13 +374,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -409,13 +412,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -490,7 +490,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -502,9 +502,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./spherical_shells.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Newton’s shell theorem</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./spherical_shells.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Newton’s shell theorem</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Newton’s shell theorem</span></h1>
 </div>
@@ -538,7 +538,7 @@ window.Quarto = {
 </div>
 <p>We want to investigate spheres with an arbitrary radial density distribution <span class="math inline">\(\rho = \rho(r)\)</span>. The following results have been described 1687 in Newton’s <em>Philosophiae Naturalis Principia Mathematica</em> and have since then been known as <em>Newton’s shell theorem</em>.</p>
 <p>Newton stated that:</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Newton's shell theorem">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -564,10 +564,8 @@ Figure&nbsp;6.1
 </figcaption>
 </figure>
 </div>
-<p>The potential outside of a solid sphere of radius <span class="math inline">\(a\)</span> and density law <span class="math inline">\(\rho=\rho(r)\)</span> can be obtained by integration over spherical shells using the <em>law of cosines</em>: <span class="math display">\[
-V(r)  = -f \int_{r'=0}^a \int_{\theta=0}^\pi \int_{\phi=0}^{2\pi}
-    \frac{\rho(r') {r'}^2 \, \mathrm d r' \sin\theta \, \mathrm d \theta \, \mathrm d \phi}{[{r'}^2 + r^2 -2 r r' \cos\theta]^{1/2}}.
-\]</span></p>
+<p>The potential outside of a solid sphere of radius <span class="math inline">\(a\)</span> and density law <span class="math inline">\(\rho=\rho(r)\)</span> can be obtained by integration over spherical shells using the <em>law of cosines</em>: <span class="math display">\[V(r)  = -f \int_{r'=0}^a \int_{\theta=0}^\pi \int_{\phi=0}^{2\pi}
+    \frac{\rho(r') {r'}^2 \, \mathrm d r' \sin\theta \, \mathrm d \theta \, \mathrm d \phi}{[{r'}^2 + r^2 -2 r r' \cos\theta]^{1/2}}.\]</span></p>
 <div id="fig-law-of-cosine" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-law-of-cosine-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -578,21 +576,13 @@ Figure&nbsp;6.2
 </figcaption>
 </figure>
 </div>
-<p>We depart from the potential of one spherical shell of radius <span class="math inline">\(a\)</span> with surface density <span class="math inline">\(\rho_F\)</span>, which can be evaluated as <span class="math display">\[
-V^F(r) = -2 \pi f \rho_F \int_{\theta=0}^\pi \frac{a^2 \sin\theta \, \mathrm d \theta}{\sqrt{r^2 + a^2 - 2ar\cos\theta}}.
-\]</span></p>
-<p>The potential <span class="math inline">\(V^F(r)\)</span> inside or outside of such a spherical shell with surface density <span class="math inline">\(\rho_F\)</span> and radius <span class="math inline">\(a\)</span> is <span class="math display">\[
-V^F(r) = -2 \pi f \frac{a}{r} \rho_F \left[ r + a - |r - a| \right].
-\]</span> Because <span class="math inline">\(r\)</span> can be either less or greater than <span class="math inline">\(a\)</span>, we distinguish between <span class="math display">\[
-V^F(r) = \begin{cases}
+<p>We depart from the potential of one spherical shell of radius <span class="math inline">\(a\)</span> with surface density <span class="math inline">\(\rho_F\)</span>, which can be evaluated as <span class="math display">\[V^F(r) = -2 \pi f \rho_F \int_{\theta=0}^\pi \frac{a^2 \sin\theta \, \mathrm d \theta}{\sqrt{r^2 + a^2 - 2ar\cos\theta}}.\]</span></p>
+<p>The potential <span class="math inline">\(V^F(r)\)</span> inside or outside of such a spherical shell with surface density <span class="math inline">\(\rho_F\)</span> and radius <span class="math inline">\(a\)</span> is <span class="math display">\[V^F(r) = -2 \pi f \frac{a}{r} \rho_F \left[ r + a - |r - a| \right].\]</span> Because <span class="math inline">\(r\)</span> can be either less or greater than <span class="math inline">\(a\)</span>, we distinguish between <span class="math display">\[V^F(r) = \begin{cases}
 -4 \pi f \rho_F \frac{a^2}{r} &amp; \quad\text{ if } r &gt; a \\
 -4 \pi f \rho_F a &amp; \quad\text{ if } r &lt; a
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 <p>We now introduce a solid sphere with a density law <span class="math inline">\(\rho = \rho(r)\)</span>. To obtain the potential <span class="math inline">\(V(r)\)</span> outside this sphere, we integrate</p>
-<p><span class="math display">\[
-V(r) = \int_{r'=0}^a V^F(r') \, \mathrm d r' = -\frac{2 \pi f}{r } \int_{r'=0}^{a} \rho(r') [r + r' - |r - r'|] r' \, \mathrm d r'
-\]</span></p>
+<p><span class="math display">\[V(r) = \int_{r'=0}^a V^F(r') \, \mathrm d r' = -\frac{2 \pi f}{r } \int_{r'=0}^{a} \rho(r') [r + r' - |r - r'|] r' \, \mathrm d r'\]</span></p>
 <p>To illustrate this, we make use of <code>SymPy</code>, a <code>Python</code> library for symbolic mathematics.</p>
 <p>We first define symbolic variables.</p>
 <div id="58a0f61b" class="cell" data-execution_count="2">
@@ -611,15 +601,11 @@ V(r) = \int_{r'=0}^a V^F(r') \, \mathrm d r' = -\frac{2 \pi f}{r } \int_{r'=0}^{
 <p><span class="math inline">\(\displaystyle \frac{2 \pi a f \rho \left(\sqrt{a^{2} - 2 a r + r^{2}} - \sqrt{a^{2} + 2 a r + r^{2}}\right)}{r}\)</span></p>
 </div>
 </div>
-<p>Since <span class="math display">\[
-\sqrt{r^2 + a^2 + 2 a r} = |r + a| = r + a
-\]</span> and <span class="math display">\[
-\sqrt{r^2 + a^2 - 2 a r} = |r - a| =
+<p>Since <span class="math display">\[\sqrt{r^2 + a^2 + 2 a r} = |r + a| = r + a\]</span> and <span class="math display">\[\sqrt{r^2 + a^2 - 2 a r} = |r - a| =
 \begin{cases}
 r - a &amp; \text{if } r &gt; a \\
 a - r &amp; \text{if } r &lt; a
-\end{cases}
-\]</span> we have to be careful with the integrand.</p>
+\end{cases}\]</span> we have to be careful with the integrand.</p>
 <p>The potential outside of the sphere is</p>
 <div id="d06d0d45" class="cell" data-execution_count="4">
 <details class="code-fold">
@@ -633,12 +619,8 @@ $$V(r) = - \frac{4 \pi a^{3} f \rho}{3 r} = -f \frac{m}{r}$$
 </div>
 <p>We recognize that this is just the <strong>potential of an equivalent point mass</strong> of <span class="math inline">\(m = \frac{4 \pi a^{3} \rho}{3}\)</span> concentrated at the center of the sphere.</p>
 <p>To get the potential inside the sphere, i.e., for <span class="math inline">\(r &lt; a\)</span>, we have to decompose the integral into two contributions.</p>
-<p>First, we evaluate the potential due to an <strong>embedded sphere of radius <span class="math inline">\(r\)</span></strong>, to which we add the contribution of a <strong>hollow sphere with inner radius <span class="math inline">\(r\)</span> and outer radius <span class="math inline">\(a\)</span></strong>: <span class="math display">\[
-V(r) = -\frac{4 \pi f}{r} \left[ \int_{r'=0}^r \rho(r') {r'}^2 \, \mathrm d r' + \int_r^a \rho(r') r r' \, \mathrm d r'\right]
-\]</span></p>
-<p>In the interior of a homogeneous sphere with an averaged mean density of <span class="math inline">\(\bar\rho\)</span> we obtain for <span class="math inline">\(0 \le r \le a\)</span> <span class="math display">\[
-V(r) = -\frac{2 \pi f \bar\rho}{3} \left(3a^2 - r^2 \right)
-\]</span></p>
+<p>First, we evaluate the potential due to an <strong>embedded sphere of radius <span class="math inline">\(r\)</span></strong>, to which we add the contribution of a <strong>hollow sphere with inner radius <span class="math inline">\(r\)</span> and outer radius <span class="math inline">\(a\)</span></strong>: <span class="math display">\[V(r) = -\frac{4 \pi f}{r} \left[ \int_{r'=0}^r \rho(r') {r'}^2 \, \mathrm d r' + \int_r^a \rho(r') r r' \, \mathrm d r'\right]\]</span></p>
+<p>In the interior of a homogeneous sphere with an averaged mean density of <span class="math inline">\(\bar\rho\)</span> we obtain for <span class="math inline">\(0 \le r \le a\)</span> <span class="math display">\[V(r) = -\frac{2 \pi f \bar\rho}{3} \left(3a^2 - r^2 \right)\]</span></p>
 <p><code>SymPy</code> gets the same result:</p>
 <div id="b0887f30" class="cell" data-execution_count="5">
 <details class="code-fold">
@@ -679,9 +661,7 @@ $$V(r) = \frac{2 \pi f \rho \left(- 3 a^{2} + r^{2}\right)}{3}$$
 </div>
 <p>From the plot we recognize that the <strong>potential is continuous</strong> at <span class="math inline">\(r=a\)</span>!</p>
 <p>Now let’s study the gravitational attraction of our sphere.</p>
-<p>The gravitational attraction is <span class="math display">\[
-g(r) = -\frac{ \partial V }{ \partial r }
-\]</span></p>
+<p>The gravitational attraction is <span class="math display">\[g(r) = -\frac{ \partial V }{ \partial r }\]</span></p>
 <p>Inside the sphere, we get</p>
 <div id="00e5161b" class="cell" data-execution_count="7">
 <details class="code-fold">
@@ -730,9 +710,7 @@ $$g(r) = - \frac{4 \pi a^{3} f \rho}{3 r^{2}}$$
 <p>The gravitational attraction is continuous but not continuously differentiable at <span class="math inline">\(r = a\)</span>. Within the sphere, it varies linearly with the distance from the center and vanishes at <span class="math inline">\(r = 0\)</span>. Outside the sphere, the attraction follows an inverse-square law, equivalent to that of a point mass located at the sphere’s center.</p>
 <section id="density-laws" class="level2" data-number="6.1">
 <h2 data-number="6.1" class="anchored" data-anchor-id="density-laws"><span class="header-section-number">6.1</span> Density laws</h2>
-<p>Now, we introduce non-trivial density laws, such as a linear density law <span class="math display">\[
-\rho(r) = \rho(0) - b r, \quad b &gt; 0.
-\]</span></p>
+<p>Now, we introduce non-trivial density laws, such as a linear density law <span class="math display">\[\rho(r) = \rho(0) - b r, \quad b &gt; 0.\]</span></p>
 <div id="eb245256" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Show the code</summary>
@@ -750,9 +728,7 @@ $$g(r) = - \frac{4 \pi a^{3} f \rho}{3 r^{2}}$$
 <p><span class="math inline">\(\displaystyle \frac{4 \pi R_{E}^{3} \rho_{m}}{3}\)</span></p>
 </div>
 </div>
-<p>This is not very helpful. Instead, we can evaluate Earth’s mass using a volume integral over a density function, e.g., <span class="math display">\[
-m_E = 4 \pi \int_0^{R_E} (\rho_0 - br) r^2 \, \mathrm d r
-\]</span> Using <code>SymPy</code> we obtain the expression</p>
+<p>This is not very helpful. Instead, we can evaluate Earth’s mass using a volume integral over a density function, e.g., <span class="math display">\[m_E = 4 \pi \int_0^{R_E} (\rho_0 - br) r^2 \, \mathrm d r\]</span> Using <code>SymPy</code> we obtain the expression</p>
 <div id="9e014f32" class="cell" data-execution_count="12">
 <details class="code-fold">
 <summary>Show the code</summary>
@@ -764,9 +740,7 @@ m_E = 4 \pi \int_0^{R_E} (\rho_0 - br) r^2 \, \mathrm d r
 </div>
 </div>
 <p>This result still contains two unknown parameters <span class="math inline">\(b\)</span> and <span class="math inline">\(\rho_0\)</span>.</p>
-<p>We exploit the fact that there must hold <span class="math display">\[
-\rho(R_E) = \rho(0) - b R_E.
-\]</span></p>
+<p>We exploit the fact that there must hold <span class="math display">\[\rho(R_E) = \rho(0) - b R_E.\]</span></p>
 <p>The density at the Earth’s surface is about <span class="math inline">\(2700\)</span> <span class="math inline">\(kg/m^3\)</span>.</p>
 <div id="7cd1ecc5" class="cell" data-execution_count="13">
 <details class="code-fold">
@@ -829,9 +803,7 @@ $$b = 1.77\ \frac{\mathrm{kg/m^3}}{\mathrm{km}}$$
 </section>
 <section id="gravitational-attraction-inside-the-earth" class="level2" data-number="6.2">
 <h2 data-number="6.2" class="anchored" data-anchor-id="gravitational-attraction-inside-the-earth"><span class="header-section-number">6.2</span> Gravitational attraction inside the Earth</h2>
-<p>It is known that the gravitational potential inside a sphere with a radially symmetric density function is <span class="math display">\[
-V(r) = -\frac{4 \pi f}{r} \left[ \int_{r'=0}^r \rho(r') {r'}^2 \, \mathrm d r' + \int_r^{R_E} \rho(r') r r' \, \mathrm d r'\right]
-\]</span> The first integral amounts for the potential at the surface of a sphere with radius , whereas the second computes the potential taken at the inner surface of a hollow sphere.</p>
+<p>It is known that the gravitational potential inside a sphere with a radially symmetric density function is <span class="math display">\[V(r) = -\frac{4 \pi f}{r} \left[ \int_{r'=0}^r \rho(r') {r'}^2 \, \mathrm d r' + \int_r^{R_E} \rho(r') r r' \, \mathrm d r'\right]\]</span> The first integral amounts for the potential at the surface of a sphere with radius , whereas the second computes the potential taken at the inner surface of a hollow sphere.</p>
 <p>With the constants derived above we want to evaluate these integrals.</p>
 <div id="b43bc906" class="cell" data-execution_count="19">
 <details class="code-fold">
@@ -871,9 +843,7 @@ $$V(r) = \frac{\pi f \left(4 R_{E}^{3} b - 6 R_{E}^{2} \rho_{0} - b r^{3} + 2 r^
 </div>
 </div>
 <p>We obtain the gravitational attraction by taking the gradient of <span class="math inline">\(V\)</span> in the direction of <span class="math inline">\(\mathbf r\)</span>:</p>
-<p><span class="math display">\[
-g(r) = -\nabla V(r) \cdot \hat{\mathbf r}
-\]</span></p>
+<p><span class="math display">\[g(r) = -\nabla V(r) \cdot \hat{\mathbf r}\]</span></p>
 <div id="470dae57" class="cell" data-execution_count="23">
 <details class="code-fold">
 <summary>Show the code</summary>
@@ -953,17 +923,9 @@ $$d = R_E - r^* = 1105.2\ \mathrm{km}$$
 <section id="moment-of-inertia" class="level2" data-number="6.4">
 <h2 data-number="6.4" class="anchored" data-anchor-id="moment-of-inertia"><span class="header-section-number">6.4</span> Moment of inertia</h2>
 <p>There are two constraints for density models: The mass of the Earth, and its moment of inertia. Both are moments of the density distribution. The mass is the second moment of the radial density distribution, whereas the mean moment of inertia is the scaled fourth moment of the radial density distribution. The moment of inertia can be inferred from a thin spherical shell of radius <span class="math inline">\(a\)</span>,</p>
-<p><span class="math display">\[
-I = \frac{2}{3} m a^2.
-\]</span></p>
-<p>The contribution of a small mass <span class="math inline">\(\mathrm d m\)</span> is therefore <span class="math display">\[
-\mathrm d I = \frac{2}{3} a^2 \, \mathrm d m.
-\]</span> The total moment of intertia an be calculated with the integral <span class="math display">\[
-I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
-\frac{8\pi}{3} \int\limits_0^{R_E}  \rho(r) r^4 \, \mathrm d r,
-\]</span> with the help of which we compute the moment of inertia factor <span class="math inline">\(\alpha\)</span>, a dimensionless number, where <span class="math display">\[
-\alpha = \frac{I}{mR_E^2}.
-\]</span> This factor is <span class="math inline">\(0.4\)</span> for a solid sphere.</p>
+<p><span class="math display">\[I = \frac{2}{3} m a^2.\]</span></p>
+<p>The contribution of a small mass <span class="math inline">\(\mathrm d m\)</span> is therefore <span class="math display">\[\mathrm d I = \frac{2}{3} a^2 \, \mathrm d m.\]</span> The total moment of intertia an be calculated with the integral <span class="math display">\[I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
+\frac{8\pi}{3} \int\limits_0^{R_E}  \rho(r) r^4 \, \mathrm d r,\]</span> with the help of which we compute the moment of inertia factor <span class="math inline">\(\alpha\)</span>, a dimensionless number, where <span class="math display">\[\alpha = \frac{I}{mR_E^2}.\]</span> This factor is <span class="math inline">\(0.4\)</span> for a solid sphere.</p>
 <p>Check using <code>SymPy</code>:</p>
 <div id="31ea6e08" class="cell" data-execution_count="30">
 <details class="code-fold">
@@ -1071,11 +1033,34 @@ I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1084,8 +1069,72 @@ I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1099,6 +1148,7 @@ I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1261,44 +1311,54 @@ I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1397,7 +1457,10 @@ I=\frac{2}{3} \int\limits_0^{R_E}  \rho(r) r^2 \, \mathrm d V =
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./mass_distribution.html" class="pagination-link" aria-label="Mass distribution">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Mass distribution</span></span>

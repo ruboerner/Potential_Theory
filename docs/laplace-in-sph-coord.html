@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./legendre-intro.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -119,17 +140,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./laplace-in-sph-coord.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Solution of the Laplace equation in spherical coordinates</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./laplace-in-sph-coord.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Solution of the Laplace equation in spherical coordinates</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -140,7 +161,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -167,13 +188,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -184,13 +202,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link">
@@ -237,13 +252,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link">
@@ -284,13 +296,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -301,13 +310,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -330,13 +336,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -371,13 +374,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -452,7 +452,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -476,9 +476,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./laplace-in-sph-coord.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Solution of the Laplace equation in spherical coordinates</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./spherical-intro.html">Spherical harmonics</a></li><li class="breadcrumb-item"><a href="./laplace-in-sph-coord.html"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Solution of the Laplace equation in spherical coordinates</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Solution of the Laplace equation in spherical coordinates</span></h1>
 </div>
@@ -498,21 +498,17 @@ window.Quarto = {
 
 
 <p>Let <span class="math inline">\(u: \mathbb R^3 \mapsto \mathbb R\)</span> be a function defined in an open subset <span class="math inline">\(\Omega \subset \mathbb R^3\)</span>.</p>
-<p>Then <span class="math inline">\(u\)</span> is a solution to the Laplace equation, if <span class="math display">\[
-\Delta u = 0
-\]</span> holds in <span class="math inline">\(\Omega\)</span>.</p>
+<p>Then <span class="math inline">\(u\)</span> is a solution to the Laplace equation, if <span class="math display">\[\Delta u = 0\]</span> holds in <span class="math inline">\(\Omega\)</span>.</p>
 <p>We refer to <span class="math inline">\(\Delta\)</span> as the <em>Laplace operator</em>.</p>
 <p>In different coordinate systems, <span class="math inline">\(\Delta\)</span> has different representations.</p>
 <section id="representations-of-the-laplace-equation" class="level2" data-number="23.1">
 <h2 data-number="23.1" class="anchored" data-anchor-id="representations-of-the-laplace-equation"><span class="header-section-number">23.1</span> Representations of the Laplace equation</h2>
 <section id="cartesian-coordinates" class="level3" data-number="23.1.1">
 <h3 data-number="23.1.1" class="anchored" data-anchor-id="cartesian-coordinates"><span class="header-section-number">23.1.1</span> Cartesian coordinates</h3>
-<p><span id="eq-laplace-cart"><span class="math display">\[
-\frac{\partial^2 u}{\partial x^2}
+<p><span id="eq-laplace-cart"><span class="math display">\[\frac{\partial^2 u}{\partial x^2}
 +\frac{\partial^2 u}{\partial y^2}
 +\frac{\partial^2 u}{\partial z^2}
-= 0
-\tag{23.1}\]</span></span></p>
+= 0 \tag{23.1}\]</span></span></p>
 </section>
 <section id="spherical-coordinates" class="level3" data-number="23.1.2">
 <h3 data-number="23.1.2" class="anchored" data-anchor-id="spherical-coordinates"><span class="header-section-number">23.1.2</span> Spherical coordinates</h3>
@@ -526,39 +522,31 @@ Figure&nbsp;23.1: Spherical coordinate system
 </figcaption>
 </figure>
 </div>
-<p>We transform from a Cartesian to a spherical system with <span class="math display">\[
-\begin{align}
+<p>We transform from a Cartesian to a spherical system with <span class="math display">\[\begin{align}
 x &amp; = r \cos \phi \sin \theta \\
 y &amp; = r \sin \phi \sin \theta \\
 z &amp; = r \cos \theta \\
 r^2 &amp; = x^2 + y^2 + z^2
-\end{align}
-\]</span></p>
-<p><span id="eq-laplace-sph"><span class="math display">\[
-\frac{1}{r^2} \frac{\partial}{\partial r}
+\end{align}\]</span></p>
+<p><span id="eq-laplace-sph"><span class="math display">\[\frac{1}{r^2} \frac{\partial}{\partial r}
   \left( r^2 \frac{\partial u}{\partial r} \right)
 + \frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta}
   \left( \sin \theta {\partial u \over \partial \theta} \right)
-+ \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 u}{\partial \varphi^2} = 0
-\tag{23.2}\]</span></span></p>
++ \frac{1}{r^2 \sin^2 \theta} \frac{\partial^2 u}{\partial \varphi^2} = 0 \tag{23.2}\]</span></span></p>
 </section>
 <section id="cylindrical-coordinates" class="level3" data-number="23.1.3">
 <h3 data-number="23.1.3" class="anchored" data-anchor-id="cylindrical-coordinates"><span class="header-section-number">23.1.3</span> Cylindrical coordinates</h3>
-<p><span id="eq-laplace-cyl"><span class="math display">\[
-\frac{1}{\rho} \frac{\partial}{\partial \rho}
+<p><span id="eq-laplace-cyl"><span class="math display">\[\frac{1}{\rho} \frac{\partial}{\partial \rho}
   \left( \rho \frac{\partial u}{\partial \rho} \right)
 + \frac{1}{\rho^2} \frac{\partial^2 u}{\partial \varphi^2}
-+ \frac{\partial^2 u}{\partial z^2 } = 0
-\tag{23.3}\]</span></span></p>
++ \frac{\partial^2 u}{\partial z^2 } = 0 \tag{23.3}\]</span></span></p>
 <p><span class="math inline">\(\rho^2 = x^2 + y^2\)</span></p>
 </section>
 <section id="polar-coordinates" class="level3" data-number="23.1.4">
 <h3 data-number="23.1.4" class="anchored" data-anchor-id="polar-coordinates"><span class="header-section-number">23.1.4</span> Polar coordinates</h3>
-<p><span id="eq-laplace-polar"><span class="math display">\[
-\frac{1}{\rho} \frac{\partial}{\partial \rho}
+<p><span id="eq-laplace-polar"><span class="math display">\[\frac{1}{\rho} \frac{\partial}{\partial \rho}
   \left( \rho \frac{\partial u}{\partial \rho} \right)
-+ \frac{1}{\rho^2} \frac{\partial^2 u}{\partial \varphi^2} =0
-\tag{23.4}\]</span></span></p>
++ \frac{1}{\rho^2} \frac{\partial^2 u}{\partial \varphi^2} =0 \tag{23.4}\]</span></span></p>
 <p><span class="math inline">\(\rho^2 = x^2 + y^2\)</span></p>
 </section>
 </section>
@@ -567,29 +555,21 @@ r^2 &amp; = x^2 + y^2 + z^2
 <p>We consider the Laplace equation in spherical coordinates as defined in <a href="#eq-laplace-sph" class="quarto-xref"><span>23.2</span></a>.</p>
 <p>For now, we assume that <span class="math inline">\(u = u(r)\)</span> is a function of the radial distance.</p>
 <p>Thus, the Laplace equation reduces to an ordinary differential equation</p>
-<p><span class="math display">\[
-\frac{\mathrm d}{\mathrm d r}
+<p><span class="math display">\[\frac{\mathrm d}{\mathrm d r}
   \left( r^2 \frac{\mathrm d u}{\mathrm d r} \right) =
   2r \frac{\mathrm d u}{\mathrm d r} + r^2
-  \frac{\mathrm d^2 u}{\mathrm d r^2} = 0.
-\]</span></p>
+  \frac{\mathrm d^2 u}{\mathrm d r^2} = 0.\]</span></p>
 <p>This equation is referred to as <em>Euler’s differential equation</em>.</p>
-<p>We solve this ODE with the <em>ansatz</em> <span class="math display">\[
-u(r) = r^\alpha, \quad u'(r) = \alpha r ^{\alpha - 1}, \quad
-u''(r) = (\alpha-1)\alpha r^{\alpha - 2}.
-\]</span></p>
-<p>It follows <span class="math display">\[
-\begin{align}
+<p>We solve this ODE with the <em>ansatz</em> <span class="math display">\[u(r) = r^\alpha, \quad u'(r) = \alpha r ^{\alpha - 1}, \quad
+u''(r) = (\alpha-1)\alpha r^{\alpha - 2}.\]</span></p>
+<p>It follows <span class="math display">\[\begin{align}
 2r \alpha r^{\alpha-1} + r^2 (\alpha-1)\alpha r^{\alpha - 2} &amp;= 0 \\
 2 \alpha u + (\alpha-1)\alpha u &amp;= 0 \\
 \alpha(\alpha+1)u &amp;= 0 \quad\text{(characteristic equation)}
-\end{align}
-\]</span></p>
-<p>The characteristic equation has the solution <span class="math display">\[
-u(r) = C_0 r^{-1} + C_1 r^0.
-\]</span></p>
+\end{align}\]</span></p>
+<p>The characteristic equation has the solution <span class="math display">\[u(r) = C_0 r^{-1} + C_1 r^0.\]</span></p>
 <p>At this point, we introduce the</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Homogeneous function">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -600,93 +580,63 @@ u(r) = C_0 r^{-1} + C_1 r^0.
 </div>
 <div class="callout-body-container callout-body">
 <p>We call a function <em>homogeneous of degree <span class="math inline">\(\lambda\)</span></em>, if under a proportional scaling of the variables <span class="math inline">\(\mathbf{x}\)</span> by a factor <span class="math inline">\(t\)</span> the function scales with a factor <span class="math inline">\(t^\lambda\)</span>:</p>
-<p><span class="math display">\[
-f(t \mathbf x ) = t^\lambda f(\mathbf x)
-\]</span></p>
+<p><span class="math display">\[f(t \mathbf x ) = t^\lambda f(\mathbf x)\]</span></p>
 <p>Example:</p>
 <p><span class="math inline">\(f(x,y) = x^2 + y^2\)</span> is a homogeneous function.</p>
-<p>We replace <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> by <span class="math inline">\(tx\)</span> and <span class="math inline">\(ty\)</span>, factor out powers of <span class="math inline">\(t\)</span>, i.e., <span class="math display">\[
-f(tx, ty) = (tx)^2 + (ty)^2 = t^2(x^2 + y^2)
-\]</span> and recognize that <span class="math inline">\(f(x,y)\)</span> is a homogeneous function of degree <span class="math inline">\(2\)</span>.</p>
+<p>We replace <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> by <span class="math inline">\(tx\)</span> and <span class="math inline">\(ty\)</span>, factor out powers of <span class="math inline">\(t\)</span>, i.e., <span class="math display">\[f(tx, ty) = (tx)^2 + (ty)^2 = t^2(x^2 + y^2)\]</span> and recognize that <span class="math inline">\(f(x,y)\)</span> is a homogeneous function of degree <span class="math inline">\(2\)</span>.</p>
 </div>
 </div>
 <p>Now we make the following ansatz:</p>
 <p>We assume that <span class="math inline">\(u\)</span> can be defined as a homogeneous function <span class="math inline">\(u_n\)</span> of degree <span class="math inline">\(n\)</span>. This is a valid choice, since homogeneous functions are solutions to Laplace’s equation.</p>
-<p>We set <span class="math display">\[
-\begin{align}
+<p>We set <span class="math display">\[\begin{align}
 u_n(x,y,z) &amp; = u_n(r \cos\phi \sin\theta, r \sin\phi \sin\theta, r \cos\theta) \\
 &amp; = r^n u_n(\cos\phi \sin\theta, \sin\phi \sin\theta,  \cos\theta) \\
 &amp; = r^n S_n(\phi, \theta)
-\end{align}
-\]</span></p>
+\end{align}\]</span></p>
 <p><span class="math inline">\(u_n = r^n S_n(\phi, \theta)\)</span> is called a <em>solid spherical harmonic</em>.</p>
-<p>Further, <span class="math display">\[
-\begin{align}
+<p>Further, <span class="math display">\[\begin{align}
 2r  \frac{ \partial u_{n} }{ \partial r }
 + r^2 \frac{ \partial^{2} u_{n} }{ \partial r^{2} }
    &amp; = 2 r n r^{n-1} S_n
   + r^2 n(n-1)r^{n-2} S_n \\
   &amp; = 2 n u_n + n(n-1) u_n \\
   &amp; = n(n+1) u_n
-\end{align}
-\]</span></p>
+\end{align}\]</span></p>
 <p>We recognize that <span class="math inline">\(f(r) = u_n(r)\)</span> and <span class="math inline">\(\lambda = n(n+1)\)</span> are <em>eigenfunctions</em> and <em>eigenvalues</em> of the eigenvalue problem</p>
-<p><span class="math display">\[
-\Delta f(r) = \lambda f(r).
-\]</span></p>
-<p>We see that the radial part of the Laplace equation for <span class="math inline">\(u_n\)</span> can be equivalently expressed by <span class="math display">\[
-n (n+1) u_n,
-\]</span> which we insert back into the full Laplace equation <a href="#eq-laplace-sph" class="quarto-xref"><span>23.2</span></a> to obtain</p>
-<p><span class="math display">\[
-n(n+1) S_n + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta}
+<p><span class="math display">\[\Delta f(r) = \lambda f(r).\]</span></p>
+<p>We see that the radial part of the Laplace equation for <span class="math inline">\(u_n\)</span> can be equivalently expressed by <span class="math display">\[n (n+1) u_n,\]</span> which we insert back into the full Laplace equation <a href="#eq-laplace-sph" class="quarto-xref"><span>23.2</span></a> to obtain</p>
+<p><span class="math display">\[n(n+1) S_n + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta}
   \left( \sin \theta {\partial S_n \over \partial \theta} \right)
-+ \frac{1}{\sin^2 \theta} \frac{\partial^2 S_n}{\partial \varphi^2} = 0.
-\]</span></p>
++ \frac{1}{\sin^2 \theta} \frac{\partial^2 S_n}{\partial \varphi^2} = 0.\]</span></p>
 <p>Note that the equation has no dependence on <span class="math inline">\(r\)</span>.</p>
 </section>
 <section id="zonal-spherical-harmonics" class="level2" data-number="23.3">
 <h2 data-number="23.3" class="anchored" data-anchor-id="zonal-spherical-harmonics"><span class="header-section-number">23.3</span> Zonal spherical harmonics</h2>
 <p>Now we seek solutions <span class="math inline">\(S_n(\theta)\)</span>. These functions are referred to as <em>zonal spherical harmonics</em>. On a surface of a sphere they only vary with the polar angle <span class="math inline">\(\theta\)</span>. Their zeros are parallel to the equator of the sphere.</p>
-<p>The Laplace equation <a href="#eq-laplace-sph" class="quarto-xref"><span>23.2</span></a> reduces to <span class="math display">\[
-\frac{1}{\sin \theta} \frac{\mathrm d}{\mathrm d \theta}
+<p>The Laplace equation <a href="#eq-laplace-sph" class="quarto-xref"><span>23.2</span></a> reduces to <span class="math display">\[\frac{1}{\sin \theta} \frac{\mathrm d}{\mathrm d \theta}
   \left( \sin \theta {\mathrm d S_n \over \mathrm d \theta} \right)
-+ n(n+1) S_n = 0
-\]</span></p>
++ n(n+1) S_n = 0\]</span></p>
 <p>We substitute <span class="math inline">\(\cos\theta\)</span> and set <span class="math inline">\(S_n(\theta)=P_n(t)\)</span>:</p>
-<p><span class="math display">\[
-\begin{align}
+<p><span class="math display">\[\begin{align}
 t &amp; = \cos\theta \\
 \mathrm{d}t &amp; = -\sin \theta \,\mathrm{d}\theta \\
 S_n(\theta) &amp; = P_n(\cos\theta) = P_n(t)
-\end{align}
-\]</span> With the chain rule we obtain <span class="math display">\[
-\begin{align}
+\end{align}\]</span> With the chain rule we obtain <span class="math display">\[\begin{align}
 \frac{\mathrm d P_n(t)}{\mathrm d \theta} &amp; = \frac{\mathrm d P_n(t)}{\mathrm d t} \frac{\mathrm d t}{\mathrm d \theta} \\
 &amp; = -\frac{\mathrm d P_n(t)}{\mathrm d t} \sin\theta \\
 \sin^2\theta &amp; = 1 - t^2
-\end{align}
-\]</span></p>
-<p>Useful steps: <span class="math display">\[
-\frac{1}{\sin \theta} \frac{\mathrm{d}}{\mathrm{d}\theta} =  
-\frac{1}{\sin \theta} \left( -\frac{\sin \theta}{\mathrm{d}t} \right) = -\frac{\mathrm{d}}{\mathrm{d}t}
-\]</span></p>
-<p><span class="math display">\[
-\sin \theta \frac{\mathrm{d}}{\mathrm{d}\theta} =
-\sin \theta \left( -\sin \theta \frac{\mathrm{d}}{\mathrm{d}t}  \right) = -\sin ^{2}\theta \frac{\mathrm{d}}{\mathrm{d}t}
-\]</span></p>
+\end{align}\]</span></p>
+<p>Useful steps: <span class="math display">\[\frac{1}{\sin \theta} \frac{\mathrm{d}}{\mathrm{d}\theta} =  
+\frac{1}{\sin \theta} \left( -\frac{\sin \theta}{\mathrm{d}t} \right) = -\frac{\mathrm{d}}{\mathrm{d}t}\]</span></p>
+<p><span class="math display">\[\sin \theta \frac{\mathrm{d}}{\mathrm{d}\theta} =
+\sin \theta \left( -\sin \theta \frac{\mathrm{d}}{\mathrm{d}t}  \right) = -\sin ^{2}\theta \frac{\mathrm{d}}{\mathrm{d}t}\]</span></p>
 <p>Finally, we end at the <em>Legendre differential equation</em></p>
-<p><span class="math display">\[
-\frac{\mathrm d}{\mathrm d t}
+<p><span class="math display">\[\frac{\mathrm d}{\mathrm d t}
 \left[
 (1-t^2) \frac{\mathrm d P_n(t)}{\mathrm d t}
-\right] + n(n+1) P_n(t) = 0
-\]</span></p>
+\right] + n(n+1) P_n(t) = 0\]</span></p>
 <p>The functions <span class="math inline">\(P_n(t) = P_n(\cos\theta)\)</span> are the <em>Legendre polynomials</em>.</p>
-<p>When a pure dependency of <span class="math inline">\(\theta\)</span> is assumed, then <span class="math display">\[
-r^{n} S_{n}(\theta) = r^{n} P_{n}(\cos \theta)
-\]</span> and <span class="math display">\[
-r^{-(n+1)}S_n = r^{-(n+1)}P_{n}(\cos \theta)
-\]</span> are solid spherical harmonics. Note that we have arrived at these two equations by replacing <span class="math inline">\(n\)</span> with <span class="math inline">\(-(n+1)\)</span>.</p>
+<p>When a pure dependency of <span class="math inline">\(\theta\)</span> is assumed, then <span class="math display">\[r^{n} S_{n}(\theta) = r^{n} P_{n}(\cos \theta)\]</span> and <span class="math display">\[r^{-(n+1)}S_n = r^{-(n+1)}P_{n}(\cos \theta)\]</span> are solid spherical harmonics. Note that we have arrived at these two equations by replacing <span class="math inline">\(n\)</span> with <span class="math inline">\(-(n+1)\)</span>.</p>
 </section>
 <section id="the-angular-component-of-the-laplace-equation" class="level2" data-number="23.4">
 <h2 data-number="23.4" class="anchored" data-anchor-id="the-angular-component-of-the-laplace-equation"><span class="header-section-number">23.4</span> The angular component of the Laplace equation</h2>
@@ -695,24 +645,18 @@ r^{-(n+1)}S_n = r^{-(n+1)}P_{n}(\cos \theta)
 <p>To arrive at <span class="math inline">\(S_n(\theta, \phi)\)</span>, we use a <em>separation of variables</em> approach of the form:</p>
 <p><span class="math display">\[S_n(\theta, \phi) = \Theta(\theta)\Phi(\phi)\]</span></p>
 <p>and write:</p>
-<p><span class="math display">\[
-\underbrace{ n(n+1)\Theta\Phi + \frac{\Phi}{\sin\theta}\frac{\mathrm d}{\mathrm d \theta}\left(\sin\theta \frac{\mathrm d \Theta}{\mathrm d \theta}\right) }_{ =m^{2} } +
+<p><span class="math display">\[\underbrace{ n(n+1)\Theta\Phi + \frac{\Phi}{\sin\theta}\frac{\mathrm d}{\mathrm d \theta}\left(\sin\theta \frac{\mathrm d \Theta}{\mathrm d \theta}\right) }_{ =m^{2} } +
 \underbrace{ \frac{\Theta}{\sin^2\theta}\frac{\mathrm d^2 \Phi}{\mathrm d \phi^2} }_{ =-m^{2} }
-=0
-\]</span></p>
+=0\]</span></p>
 <p>or, after multiplying by <span class="math inline">\(\dfrac{\sin^{2}\theta}{\Theta \Phi}\)</span>:</p>
-<p><span class="math display">\[
-n(n+1) \sin^2\theta + \frac{\sin\theta}{\Theta} \frac{\mathrm d}{\mathrm d \theta}
-\left(\sin\theta \frac{\mathrm d \Theta}{\mathrm d \theta}\right) = m^2
-\]</span></p>
+<p><span class="math display">\[n(n+1) \sin^2\theta + \frac{\sin\theta}{\Theta} \frac{\mathrm d}{\mathrm d \theta}
+\left(\sin\theta \frac{\mathrm d \Theta}{\mathrm d \theta}\right) = m^2\]</span></p>
 <p><span class="math display">\[\frac{1}{\Phi} \frac{\mathrm d^2 \Phi}{\mathrm d \phi^2} = -m^2\]</span></p>
 <p>Solutions can be provided for both equations.</p>
 <p>First, we consider:</p>
 <p><span class="math display">\[\Phi''+m^2 \Phi = 0\]</span></p>
 <p>This is a harmonic differential equation with the solution:</p>
-<p><span class="math display">\[
-\Phi(\phi) = A_m \cos m \phi + B_m \sin m \phi
-\]</span></p>
+<p><span class="math display">\[\Phi(\phi) = A_m \cos m \phi + B_m \sin m \phi\]</span></p>
 <p>The other equation is:</p>
 <p><span class="math display">\[\dfrac{1}{\sin\theta}\frac{\mathrm d}{\mathrm d \theta}
 \left(\sin\theta \frac{\mathrm d \Theta}{\mathrm d \theta}\right) +
@@ -729,56 +673,42 @@ n(n+1) - \frac{m^2}{1-t^2}
 \right] P_n^m(t) = 0\]</span></p>
 <p>The desired <span class="math inline">\(P_n^m(t)\)</span> are <em>associated Legendre functions</em> of order <span class="math inline">\(m\)</span> and degree <span class="math inline">\(n\)</span>.</p>
 <p>The associated Legendre functions can be most easily defined through the derivatives of the Legendre polynomials with <span class="math inline">\(0 \le m \le n\)</span>:</p>
-<p><span class="math display">\[
-\begin{align}
+<p><span class="math display">\[\begin{align}
 P_n^m(t) &amp; = (1 - t^2)^{\frac{m}{2}} \frac{\mathrm d^m}{\mathrm dt^m}P_n(t)  \\
 P_n^m(\cos \theta)  &amp; = \sin ^{m}\theta P_n^{(m)}(\cos \theta)
-\end{align}
-\]</span></p>
+\end{align}\]</span></p>
 <p>where <span class="math inline">\(P_{n}^{(m)}\)</span> is the <span class="math inline">\(m\)</span>-th derivative of <span class="math inline">\(P_{n}\)</span> with respect to <span class="math inline">\(\cos \theta\)</span>.</p>
 <section id="properties" class="level3" data-number="23.4.1">
 <h3 data-number="23.4.1" class="anchored" data-anchor-id="properties"><span class="header-section-number">23.4.1</span> Properties</h3>
 <p>Orthogonality:</p>
-<p><span class="math display">\[
-\int\limits_{-1}^{+1} P_n^m(t) P_{n'}^m(t) \, \dd t =
+<p><span class="math display">\[\int\limits_{-1}^{+1} P_n^m(t) P_{n'}^m(t) \, \dd t =
 \begin{cases}
 0 &amp; n \ne n' \\
 \frac{2 (n+m)!}{(2n+1)(n-m)!} &amp; n = n'
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 <p>Symmetry: Follows from properties of Legendre polynomials <span class="math inline">\(P_n\)</span>, i.e., from <span class="math inline">\(P_n(-t) = (-1)^n P_n(t)\)</span> we obtain</p>
-<p><span class="math display">\[
-P_n^m(-t) = (-1)^{n+m} P_n^m(t)
-\]</span></p>
+<p><span class="math display">\[P_n^m(-t) = (-1)^{n+m} P_n^m(t)\]</span></p>
 <p>For <span class="math inline">\(m=0\)</span>, the associated Legendre functions are Legendre polynomials, i.e.,</p>
-<p><span class="math display">\[
-P_n^m(t) = P_n(t) \text{ for } m=0.
-\]</span></p>
+<p><span class="math display">\[P_n^m(t) = P_n(t) \text{ for } m=0.\]</span></p>
 <p>When <span class="math inline">\(m&gt;0\)</span>, the order represents the index <span class="math inline">\(m\)</span> of the associated azimuthal Fourier coefficient in <span class="math inline">\(\sin m \varphi\)</span> and <span class="math inline">\(\cos m \varphi\)</span>.</p>
 <p>The magnitude of the <span class="math inline">\(P_n^m\)</span> strongly varies with <span class="math inline">\(m\)</span>, e.g.,</p>
-<p><span class="math display">\[
-\frac{P_4^1}{P_4^4} = \frac{1}{2016}.
-\]</span></p>
+<p><span class="math display">\[\frac{P_4^1}{P_4^4} = \frac{1}{2016}.\]</span></p>
 </section>
 </section>
 <section id="schmidt-semi-normalized-legendre-functions" class="level2" data-number="23.5">
 <h2 data-number="23.5" class="anchored" data-anchor-id="schmidt-semi-normalized-legendre-functions"><span class="header-section-number">23.5</span> Schmidt semi-normalized Legendre functions</h2>
 <p>To better reflect the relative weight of the spherical harmonic coefficients, A. Schmidt has introduced a normalization, such that</p>
-<p><span class="math display">\[
-Y_n^m(t) =
+<p><span class="math display">\[Y_n^m(t) =
 \begin{cases}
 P_n^m(t) &amp; m = 0 \\
 \sqrt{2 \frac{(n-m)!}{(n+m)!}} P_n^m(t) &amp; m&gt;0.
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 </section>
 <section id="summary" class="level2" data-number="23.6">
 <h2 data-number="23.6" class="anchored" data-anchor-id="summary"><span class="header-section-number">23.6</span> Summary</h2>
 <p>The variations in latitude can be described by associated Legendre functions, while longitudinal variations can be represented by a Fourier series.</p>
 <p>We can therefore write</p>
-<p><span class="math display">\[
-f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g_n^m \cos m \varphi + h_n^m \sin m \varphi)}_{\text{Fourier series in longitude}} \underbrace{P_n^m(\cos\theta)}_{\text{assoc. LF in latitude}}
-\]</span></p>
+<p><span class="math display">\[f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g_n^m \cos m \varphi + h_n^m \sin m \varphi)}_{\text{Fourier series in longitude}} \underbrace{P_n^m(\cos\theta)}_{\text{assoc. LF in latitude}}\]</span></p>
 </section>
 <section id="interactive-tool" class="level2" data-number="23.7">
 <h2 data-number="23.7" class="anchored" data-anchor-id="interactive-tool"><span class="header-section-number">23.7</span> Interactive tool</h2>
@@ -865,11 +795,34 @@ f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -878,8 +831,72 @@ f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -893,6 +910,7 @@ f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1055,44 +1073,54 @@ f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1191,7 +1219,10 @@ f(\theta, \varphi) = \sum\limits_{n=0}^\infty \sum\limits_{m=0}^n \underbrace{(g
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./legendre-intro.html" class="pagination-link" aria-label="Numerical computation of Legendre polynomials">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Numerical computation of Legendre polynomials</span></span>

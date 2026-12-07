@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./fields.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1447,17 +1468,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./gravpotential.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The gravity potential function</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./gravpotential.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The gravity potential function</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -1468,7 +1489,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -1495,13 +1516,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -1512,13 +1530,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link active">
@@ -1565,13 +1580,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link">
@@ -1612,13 +1624,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -1629,13 +1638,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -1658,13 +1664,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -1699,13 +1702,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -1780,7 +1780,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -1789,9 +1789,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./gravpotential.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The gravity potential function</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./gravpotential.html">Newton potential</a></li><li class="breadcrumb-item"><a href="./gravpotential.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The gravity potential function</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The gravity potential function</span></h1>
 </div>
@@ -1810,142 +1810,86 @@ window.Quarto = {
 </header>
 
 
-<p>For two point masses <span class="math inline">\(M\)</span> and <span class="math inline">\(m\)</span>, separated by <span class="math display">\[
-r = \lVert \mathbf r\rVert ,
-\]</span> the gravitational potential energy is <span class="math display">\[
-V(r)=-\frac{f M m}{r}.
-\]</span> If the Earth generates the gravitational potential <span class="math display">\[
-\Phi(\mathbf{r}) = -\frac{f M}{r},
-\]</span> then simply <span class="math display">\[
-V(\mathbf{r}) = m \Phi(\mathbf{r}).
-\]</span> Thus the potential <span class="math inline">\(\Phi\)</span> is a property of the gravitational field, whereas <span class="math inline">\(V\)</span> depends additionally on the test mass.</p>
+<p>For two point masses <span class="math inline">\(M\)</span> and <span class="math inline">\(m\)</span>, separated by <span class="math display">\[r = \lVert \mathbf r\rVert ,\]</span> the gravitational potential energy is <span class="math display">\[V(r)=-\frac{f M m}{r}.\]</span> If the Earth generates the gravitational potential <span class="math display">\[\Phi(\mathbf{r}) = -\frac{f M}{r},\]</span> then simply <span class="math display">\[V(\mathbf{r}) = m \Phi(\mathbf{r}).\]</span> Thus the potential <span class="math inline">\(\Phi\)</span> is a property of the gravitational field, whereas <span class="math inline">\(V\)</span> depends additionally on the test mass.</p>
 <p>Assuming for the moment that the Earth is fixed at the origin, the particle has kinetic energy</p>
-<p><span class="math display">\[
-T=\frac12 m\dot{\mathbf r}^{\,2}.
-\]</span> Hence, the <em>Lagrangian</em> is <span class="math display">\[
-L=T-V
+<p><span class="math display">\[T=\frac12 m\dot{\mathbf r}^{\,2}.\]</span> Hence, the <em>Lagrangian</em> is <span class="math display">\[L=T-V
 =
 \frac12m\dot{\mathbf r}^{\,2}
-+\frac{f M m}{r}.
-\]</span></p>
++\frac{f M m}{r}.\]</span></p>
 <p>The Euler–Lagrange equation in vector form is</p>
-<p><span class="math display">\[
-\frac{\mathrm d}{\mathrm dt}
+<p><span class="math display">\[\frac{\mathrm d}{\mathrm dt}
 \frac{\partial L}{\partial\dot{\mathbf r}}
 -
 \frac{\partial L}{\partial\mathbf r}
-=0.
-\]</span></p>
-<p>The first term is simply <span class="math display">\[
+=0.\]</span></p>
+<p>The first term is simply <span class="math display">\[\frac{\partial L}{\partial\dot{\mathbf r}}
+=
+m\dot{\mathbf r},\]</span></p>
+<p>and therefore <span class="math display">\[\frac{\mathrm d}{\mathrm dt}
 \frac{\partial L}{\partial\dot{\mathbf r}}
 =
-m\dot{\mathbf r},
-\]</span></p>
-<p>and therefore <span class="math display">\[
-\frac{\mathrm d}{\mathrm dt}
-\frac{\partial L}{\partial\dot{\mathbf r}}
+m\ddot{\mathbf r}.\]</span> For the spatial derivative we use <span class="math display">\[\nabla\frac{1}{r}
 =
-m\ddot{\mathbf r}.
-\]</span> For the spatial derivative we use <span class="math display">\[
-\nabla\frac{1}{r}
-=
--\frac{\mathbf r}{r^3}.
-\]</span> Consequently, <span class="math display">\[
-\frac{\partial L}{\partial\mathbf r}
+-\frac{\mathbf r}{r^3}.\]</span> Consequently, <span class="math display">\[\frac{\partial L}{\partial\mathbf r}
 =
 fMm\nabla\frac1r
 =
--fMm\frac{\mathbf r}{r^3}.
-\]</span> The Euler–Lagrange equation therefore gives <span class="math display">\[
-m\ddot{\mathbf r}
+-fMm\frac{\mathbf r}{r^3}.\]</span> The Euler–Lagrange equation therefore gives <span class="math display">\[m\ddot{\mathbf r}
 =
--fMm\frac{\mathbf r}{r^3}.
-\]</span> After cancelling m, <span class="math display">\[
-\boxed{
+-fMm\frac{\mathbf r}{r^3}.\]</span> After cancelling m, <span class="math display">\[\boxed{
 \ddot{\mathbf r}
 =
 -fM\frac{\mathbf r}{r^3}
-}
-\]</span></p>
-<p>and hence <span class="math display">\[
-\boxed{
+}\]</span></p>
+<p>and hence <span class="math display">\[\boxed{
 \mathbf F
 =
 -f\frac{Mm}{r^3}\mathbf r
-}.
-\]</span> The magnitude is Newton’s familiar inverse-square law.</p>
-<p>We rewrite the Lagrangian as <span class="math display">\[
-L
+}.\]</span> The magnitude is Newton’s familiar inverse-square law.</p>
+<p>We rewrite the Lagrangian as <span class="math display">\[L
 =
 \frac{1}{2} m \dot{\mathbf r}^{\,2}
 -
-m\Phi(\mathbf r).
-\]</span> Then Euler–Lagrange immediately produces <span class="math display">\[
-m\ddot{\mathbf r}
+m\Phi(\mathbf r).\]</span> Then Euler–Lagrange immediately produces <span class="math display">\[m\ddot{\mathbf r}
 =
--m\nabla\Phi,
-\]</span> or <span class="math display">\[
-\boxed{
+-m\nabla\Phi,\]</span> or <span class="math display">\[\boxed{
 \ddot{\mathbf r}
 =
 -\nabla\Phi
-}.
-\]</span> Thus the gravitational acceleration is <span class="math display">\[
-\boxed{
+}.\]</span> Thus the gravitational acceleration is <span class="math display">\[\boxed{
 \mathbf g=-\nabla\Phi
-}.
-\]</span></p>
+}.\]</span></p>
 <section id="what-happens-when-the-earth-is-not-stationary" class="level2" data-number="3.1">
 <h2 data-number="3.1" class="anchored" data-anchor-id="what-happens-when-the-earth-is-not-stationary"><span class="header-section-number">3.1</span> What happens when the Earth is not stationary?</h2>
-<p>We define Earth and particle positions as <span class="math inline">\(\mathbf r_M\)</span> and <span class="math inline">\(\mathbf r_m\)</span>. The Lagrangian is now <span class="math display">\[
-L
+<p>We define Earth and particle positions as <span class="math inline">\(\mathbf r_M\)</span> and <span class="math inline">\(\mathbf r_m\)</span>. The Lagrangian is now <span class="math display">\[L
 =
 \frac12M\dot{\mathbf r}_M^2
 +
 \frac12m\dot{\mathbf r}_m^2
 +
 \frac{f M m}
-{\lVert\mathbf r_m-\mathbf r_M\rVert}.
-\]</span> We introduce the centre-of-mass and relative coordinates <span class="math display">\[
-\mathbf R
+{\lVert\mathbf r_m-\mathbf r_M\rVert}.\]</span> We introduce the centre-of-mass and relative coordinates <span class="math display">\[\mathbf R
 =
 \frac{M\mathbf r_M+m\mathbf r_m}{M+m},
 \qquad
 \mathbf r
 =
-\mathbf r_m-\mathbf r_M.
-\]</span></p>
-<p>Then the Lagrangian separates: <span class="math display">\[
-L
+\mathbf r_m-\mathbf r_M.\]</span></p>
+<p>Then the Lagrangian separates: <span class="math display">\[L
 =
 \frac12(M+m)\dot{\mathbf R}^{\,2}
 +
 \frac12\mu\dot{\mathbf r}^{\,2}
 +
-\frac{fMm}{r},
-\]</span> where <span class="math display">\[
-\mu=\frac{Mm}{M+m}
-\]</span> is the <strong>reduced mass</strong>.</p>
-<p>The centre of mass moves uniformly, <span class="math display">\[
-\ddot{\mathbf R}=0,
-\]</span> while the relative motion satisfies <span class="math display">\[
-\mu\ddot{\mathbf r}
+\frac{fMm}{r},\]</span> where <span class="math display">\[\mu=\frac{Mm}{M+m}\]</span> is the <strong>reduced mass</strong>.</p>
+<p>The centre of mass moves uniformly, <span class="math display">\[\ddot{\mathbf R}=0,\]</span> while the relative motion satisfies <span class="math display">\[\mu\ddot{\mathbf r}
 =
--fMm\frac{\mathbf r}{r^3}.
-\]</span> Since <span class="math display">\[
-\frac{Mm}{\mu}=M+m,
-\]</span> we obtain <span class="math display">\[
-\boxed{
+-fMm\frac{\mathbf r}{r^3}.\]</span> Since <span class="math display">\[\frac{Mm}{\mu}=M+m,\]</span> we obtain <span class="math display">\[\boxed{
 \ddot{\mathbf r}
 =
 -f(M+m)\frac{\mathbf r}{r^3}
-}.
-\]</span> From the usual geophysical approximation <span class="math display">\[
-M \gg m
-\]</span> we obtain <span class="math display">\[
-M + m \approx M, \qquad \mu \approx m
-\]</span></p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Centre-of-mass">
+}.\]</span> From the usual geophysical approximation <span class="math display">\[M \gg m\]</span> we obtain <span class="math display">\[M + m \approx M, \qquad \mu \approx m\]</span></p>
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1957,7 +1901,7 @@ M + m \approx M, \qquad \mu \approx m
 <div class="callout-body-container callout-body">
 <p>We put the two masses with variable <span class="math inline">\(M\)</span> and fixed <span class="math inline">\(m=1\)</span> at <span class="math inline">\(x_{M}=0\)</span> and <span class="math inline">\(x_{m}=50\)</span>, resp.</p>
 <p>Move the slider to change the value of the mass <span class="math inline">\(M\)</span>. Observe the change of the centre-of-mass and the reduced mass.</p>
-<marimo-quarto-island data-marimo-payload="eyJwcm90b2NvbFZlcnNpb24iOjIsImFwcCI6eyJpZCI6Im1hcmltby1kMmJjZjg5ZTYzNzQiLCJydW50aW1lQ2VsbENvdW50IjoyLCJhc3NldHMiOnsibW9kdWxlU2NyaXB0cyI6WyJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0BtYXJpbW8tdGVhbS9pc2xhbmRzQDAuMjUuMS9kaXN0L21haW4uanMiXSwibGlua3MiOlt7ImhyZWYiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0BtYXJpbW8tdGVhbS9pc2xhbmRzQDAuMjUuMS9kaXN0L3N0eWxlLmNzcyIsInJlbCI6InN0eWxlc2hlZXQiLCJ0aXRsZSI6Im1hcmltby1pc2xhbmRzIiwiY3Jvc3NvcmlnaW4iOiJhbm9ueW1vdXMifSx7InJlbCI6InByZWNvbm5lY3QiLCJocmVmIjoiaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbSJ9LHsicmVsIjoicHJlY29ubmVjdCIsImhyZWYiOiJodHRwczovL2ZvbnRzLmdzdGF0aWMuY29tIiwiY3Jvc3NvcmlnaW4iOiIifSx7ImhyZWYiOiJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI_ZmFtaWx5PUZpcmErTW9ubzp3Z2h0QDQwMDs1MDA7NzAwJmZhbWlseT1Mb3JhJmZhbWlseT1QVCtTYW5zOndnaHRANDAwOzcwMCZkaXNwbGF5PXN3YXAiLCJyZWwiOiJzdHlsZXNoZWV0In0seyJyZWwiOiJzdHlsZXNoZWV0IiwiaHJlZiI6Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0va2F0ZXhAMC4xOC41L2Rpc3Qva2F0ZXgubWluLmNzcyIsImludGVncml0eSI6InNoYTM4NC0yZE5pL202SnRTaXZpem5yT0laNWZUaVo1QXMwSW4yUXdrdVhTZ29xY1F0Q05wbHZKQWJ0K2p2ZWVOKzhlbjczIiwiY3Jvc3NvcmlnaW4iOiJhbm9ueW1vdXMifV0sImhlYWRUYWdzIjpbeyJ0YWciOiJtYXJpbW8tZmlsZW5hbWUiLCJhdHRycyI6eyJoaWRkZW4iOiIifSwidGV4dCI6ImdyYXZwb3RlbnRpYWwucW1kIn1dLCJ2ZXJzaW9uIjoiMC4yNS4xIn0sIm5vdGVib29rQ29kZSI6ImltcG9ydCBtYXJpbW9cblxuX19nZW5lcmF0ZWRfd2l0aCA9IFwiMC4yNS4xXCJcbmFwcCA9IG1hcmltby5BcHAoKVxuXG5cbkBhcHAuY2VsbFxuZGVmIF8oKTpcbiAgICBpbXBvcnQgbWFyaW1vIGFzIG1vXG4gICAgck0gPSAwLjBcbiAgICBybSA9IDUwLjBcbiAgICBNID0gbW8udWkuc2xpZGVyKC0yLCAzLCB2YWx1ZT0wLCBzdGVwPTAuMSwgbGFiZWw9XCJsb2coTSlcIiwgc2hvd192YWx1ZT1UcnVlKVxuICAgIE1cbiAgICByZXR1cm4gTSwgbW8sIHJNLCBybVxuXG5cbkBhcHAuY2VsbFxuZGVmIF8oTSwgbW8sIHJNLCBybSk6XG4gICAgbSA9IDEuMFxuICAgIG1hc3MgPSAxMC4wKiooTS52YWx1ZSlcbiAgICBSID0gKG1hc3MgKiByTSArIG0gKiBybSkgLyAobWFzcyArIG0pXG4gICAgbW8ubWQoZicnJ1xuICAgIENlbnRyZS1vZi1tYXNzIGF0IFIgPSB7UjouMmZ9XG5cbiAgICAkbSQgPSB7bTouMmZ9IGtnXG5cbiAgICAkTSQgPSB7bWFzczouMmZ9IGtnXG5cbiAgICBSZWR1Y2VkIG1hc3MgJFxcbXUkID0ge21hc3MgKiBtIC8gKG1hc3MgKyBtKTouMmZ9IGtnJycnKVxuICAgIHJldHVyblxuXG5cbmlmIF9fbmFtZV9fID09IFwiX19tYWluX19cIjpcbiAgICBhcHAucnVuKCkifSwiY2VsbCI6eyJpbmRleCI6MCwiaHRtbCI6IjxtYXJpbW8taXNsYW5kXG4gICAgZGF0YS1hcHAtaWQ9XCJtYXJpbW8tZDJiY2Y4OWU2Mzc0XCJcbiAgICBkYXRhLWNlbGwtaWQ9XCJIYm9sXCJcbiAgICBkYXRhLXJlYWN0aXZlPVwidHJ1ZVwiXG4-XG4gICAgPG1hcmltby1jZWxsLW91dHB1dD5cbiAgICA8bWFyaW1vLXVpLWVsZW1lbnQgb2JqZWN0LWlkPSdIYm9sLTAnIHJhbmRvbS1pZD0nODM5YTI1ZmUtMWRkOC02OWQ1LTkxOTQtODIxM2NlYzBhYThhJz48bWFyaW1vLXNsaWRlciBkYXRhLWluaXRpYWwtdmFsdWU9JzAnIGRhdGEtbGFiZWw9JyZxdW90OyYjOTI7dTAwM2NzcGFuIGNsYXNzPSYjOTI7JnF1b3Q7bWFya2Rvd24gcHJvc2UgZGFyazpwcm9zZS1pbnZlcnQgY29udGVudHMmIzkyOyZxdW90OyYjOTI7dTAwM2UmIzkyO3UwMDNjc3BhbiBjbGFzcz0mIzkyOyZxdW90O3BhcmFncmFwaCYjOTI7JnF1b3Q7JiM5Mjt1MDAzZWxvZyhNKSYjOTI7dTAwM2Mvc3BhbiYjOTI7dTAwM2UmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJnF1b3Q7JyBkYXRhLXN0YXJ0PSctMicgZGF0YS1zdG9wPSczJyBkYXRhLXN0ZXA9JzAuMScgZGF0YS1zdGVwcz0nW10nIGRhdGEtZGVib3VuY2U9J2ZhbHNlJyBkYXRhLWRpc2FibGVkPSdmYWxzZScgZGF0YS1vcmllbnRhdGlvbj0nJnF1b3Q7aG9yaXpvbnRhbCZxdW90OycgZGF0YS1zaG93LXZhbHVlPSd0cnVlJyBkYXRhLWluY2x1ZGUtaW5wdXQ9J2ZhbHNlJyBkYXRhLWZ1bGwtd2lkdGg9J2ZhbHNlJz48L21hcmltby1zbGlkZXI-PC9tYXJpbW8tdWktZWxlbWVudD5cbiAgICA8L21hcmltby1jZWxsLW91dHB1dD5cbiAgICA8bWFyaW1vLWNlbGwtY29kZSBoaWRkZW4-aW1wb3J0JTIwbWFyaW1vJTIwYXMlMjBtbyUwQXJNJTIwJTNEJTIwMC4wJTBBcm0lMjAlM0QlMjA1MC4wJTBBTSUyMCUzRCUyMG1vLnVpLnNsaWRlcigtMiUyQyUyMDMlMkMlMjB2YWx1ZSUzRDAlMkMlMjBzdGVwJTNEMC4xJTJDJTIwbGFiZWwlM0QlMjJsb2coTSklMjIlMkMlMjBzaG93X3ZhbHVlJTNEVHJ1ZSklMEFNPC9tYXJpbW8tY2VsbC1jb2RlPlxuPC9tYXJpbW8taXNsYW5kPiIsIm9wdGlvbnMiOnsibGFuZ3VhZ2UiOiJweXRob24iLCJyZW5kZXIiOnsic291cmNlIjpmYWxzZSwib3V0cHV0Ijp0cnVlLCJpbmNsdWRlIjp0cnVlLCJlZGl0b3IiOmZhbHNlLCJlcnJvciI6dHJ1ZSwic2VydmVyT3V0cHV0Ijp0cnVlfSwiZXhlY3V0aW9uIjp7ImVuYWJsZWQiOnRydWV9LCJtYXJpbW8iOnsiZGlzYWJsZWQiOmZhbHNlLCJ1bnBhcnNhYmxlIjpmYWxzZX19fX0" data-marimo-payload-encoding="base64url" data-marimo-theme-mode="auto"></marimo-quarto-island>
+<marimo-quarto-island data-marimo-payload="eyJwcm90b2NvbFZlcnNpb24iOjIsImFwcCI6eyJpZCI6Im1hcmltby1kMmJjZjg5ZTYzNzQiLCJydW50aW1lQ2VsbENvdW50IjoyLCJhc3NldHMiOnsibW9kdWxlU2NyaXB0cyI6WyJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0BtYXJpbW8tdGVhbS9pc2xhbmRzQDAuMjYuMS9kaXN0L21haW4uanMiXSwibGlua3MiOlt7ImhyZWYiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0BtYXJpbW8tdGVhbS9pc2xhbmRzQDAuMjYuMS9kaXN0L3N0eWxlLmNzcyIsInJlbCI6InN0eWxlc2hlZXQiLCJ0aXRsZSI6Im1hcmltby1pc2xhbmRzIiwiY3Jvc3NvcmlnaW4iOiJhbm9ueW1vdXMifSx7InJlbCI6InByZWNvbm5lY3QiLCJocmVmIjoiaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbSJ9LHsicmVsIjoicHJlY29ubmVjdCIsImhyZWYiOiJodHRwczovL2ZvbnRzLmdzdGF0aWMuY29tIiwiY3Jvc3NvcmlnaW4iOiIifSx7ImhyZWYiOiJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI_ZmFtaWx5PUZpcmErTW9ubzp3Z2h0QDQwMDs1MDA7NzAwJmZhbWlseT1Mb3JhJmZhbWlseT1QVCtTYW5zOndnaHRANDAwOzcwMCZkaXNwbGF5PXN3YXAiLCJyZWwiOiJzdHlsZXNoZWV0In0seyJyZWwiOiJzdHlsZXNoZWV0IiwiaHJlZiI6Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0va2F0ZXhAMC4xOC41L2Rpc3Qva2F0ZXgubWluLmNzcyIsImludGVncml0eSI6InNoYTM4NC0yZE5pL202SnRTaXZpem5yT0laNWZUaVo1QXMwSW4yUXdrdVhTZ29xY1F0Q05wbHZKQWJ0K2p2ZWVOKzhlbjczIiwiY3Jvc3NvcmlnaW4iOiJhbm9ueW1vdXMifV0sImhlYWRUYWdzIjpbeyJ0YWciOiJtYXJpbW8tZmlsZW5hbWUiLCJhdHRycyI6eyJoaWRkZW4iOiIifSwidGV4dCI6ImdyYXZwb3RlbnRpYWwucW1kIn1dLCJ2ZXJzaW9uIjoiMC4yNi4xIn0sIm5vdGVib29rQ29kZSI6ImltcG9ydCBtYXJpbW9cblxuX19nZW5lcmF0ZWRfd2l0aCA9IFwiMC4yNi4xXCJcbmFwcCA9IG1hcmltby5BcHAoKVxuXG5cbkBhcHAuY2VsbFxuZGVmIF8oKTpcbiAgICBpbXBvcnQgbWFyaW1vIGFzIG1vXG4gICAgck0gPSAwLjBcbiAgICBybSA9IDUwLjBcbiAgICBNID0gbW8udWkuc2xpZGVyKC0yLCAzLCB2YWx1ZT0wLCBzdGVwPTAuMSwgbGFiZWw9XCJsb2coTSlcIiwgc2hvd192YWx1ZT1UcnVlKVxuICAgIE1cbiAgICByZXR1cm4gTSwgbW8sIHJNLCBybVxuXG5cbkBhcHAuY2VsbFxuZGVmIF8oTSwgbW8sIHJNLCBybSk6XG4gICAgbSA9IDEuMFxuICAgIG1hc3MgPSAxMC4wKiooTS52YWx1ZSlcbiAgICBSID0gKG1hc3MgKiByTSArIG0gKiBybSkgLyAobWFzcyArIG0pXG4gICAgbW8ubWQoZicnJ1xuICAgIENlbnRyZS1vZi1tYXNzIGF0IFIgPSB7UjouMmZ9XG5cbiAgICAkbSQgPSB7bTouMmZ9IGtnXG5cbiAgICAkTSQgPSB7bWFzczouMmZ9IGtnXG5cbiAgICBSZWR1Y2VkIG1hc3MgJFxcbXUkID0ge21hc3MgKiBtIC8gKG1hc3MgKyBtKTouMmZ9IGtnJycnKVxuXG5cbmlmIF9fbmFtZV9fID09IFwiX19tYWluX19cIjpcbiAgICBhcHAucnVuKCkifSwiY2VsbCI6eyJpbmRleCI6MCwiaHRtbCI6IjxtYXJpbW8taXNsYW5kXG4gICAgZGF0YS1hcHAtaWQ9XCJtYXJpbW8tZDJiY2Y4OWU2Mzc0XCJcbiAgICBkYXRhLWNlbGwtaWQ9XCJIYm9sXCJcbiAgICBkYXRhLXJlYWN0aXZlPVwidHJ1ZVwiXG4-XG4gICAgPG1hcmltby1jZWxsLW91dHB1dD5cbiAgICA8bWFyaW1vLXVpLWVsZW1lbnQgb2JqZWN0LWlkPSdIYm9sLTAnIHJhbmRvbS1pZD0nOWM4YTQzMmMtMDhlMS05NDUxLWVkN2YtYzljMWNmNGVkYTYwJz48bWFyaW1vLXNsaWRlciBkYXRhLWluaXRpYWwtdmFsdWU9JzAnIGRhdGEtbGFiZWw9JyZxdW90OyYjOTI7dTAwM2NzcGFuIGNsYXNzPSYjOTI7JnF1b3Q7bWFya2Rvd24gcHJvc2UgZGFyazpwcm9zZS1pbnZlcnQgY29udGVudHMmIzkyOyZxdW90OyYjOTI7dTAwM2UmIzkyO3UwMDNjc3BhbiBjbGFzcz0mIzkyOyZxdW90O3BhcmFncmFwaCYjOTI7JnF1b3Q7JiM5Mjt1MDAzZWxvZyhNKSYjOTI7dTAwM2Mvc3BhbiYjOTI7dTAwM2UmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJnF1b3Q7JyBkYXRhLXN0YXJ0PSctMicgZGF0YS1zdG9wPSczJyBkYXRhLXN0ZXA9JzAuMScgZGF0YS1zdGVwcz0nJiM5MTsmIzkzOycgZGF0YS1kZWJvdW5jZT0nZmFsc2UnIGRhdGEtZGlzYWJsZWQ9J2ZhbHNlJyBkYXRhLW9yaWVudGF0aW9uPScmcXVvdDtob3Jpem9udGFsJnF1b3Q7JyBkYXRhLXNob3ctdmFsdWU9J3RydWUnIGRhdGEtaW5jbHVkZS1pbnB1dD0nZmFsc2UnIGRhdGEtZnVsbC13aWR0aD0nZmFsc2UnPjwvbWFyaW1vLXNsaWRlcj48L21hcmltby11aS1lbGVtZW50PlxuICAgIDwvbWFyaW1vLWNlbGwtb3V0cHV0PlxuICAgIDxtYXJpbW8tY2VsbC1jb2RlIGhpZGRlbj5pbXBvcnQlMjBtYXJpbW8lMjBhcyUyMG1vJTBBck0lMjAlM0QlMjAwLjAlMEFybSUyMCUzRCUyMDUwLjAlMEFNJTIwJTNEJTIwbW8udWkuc2xpZGVyKC0yJTJDJTIwMyUyQyUyMHZhbHVlJTNEMCUyQyUyMHN0ZXAlM0QwLjElMkMlMjBsYWJlbCUzRCUyMmxvZyhNKSUyMiUyQyUyMHNob3dfdmFsdWUlM0RUcnVlKSUwQU08L21hcmltby1jZWxsLWNvZGU-XG48L21hcmltby1pc2xhbmQ-Iiwib3B0aW9ucyI6eyJsYW5ndWFnZSI6InB5dGhvbiIsInJlbmRlciI6eyJzb3VyY2UiOmZhbHNlLCJvdXRwdXQiOnRydWUsImluY2x1ZGUiOnRydWUsImVkaXRvciI6ZmFsc2UsImVycm9yIjp0cnVlLCJzZXJ2ZXJPdXRwdXQiOnRydWV9LCJleGVjdXRpb24iOnsiZW5hYmxlZCI6dHJ1ZX0sIm1hcmltbyI6eyJkaXNhYmxlZCI6ZmFsc2UsInVucGFyc2FibGUiOmZhbHNlfX19fQ" data-marimo-payload-encoding="base64url" data-marimo-theme-mode="auto"></marimo-quarto-island>
 <marimo-quarto-island data-marimo-payload="eyJwcm90b2NvbFZlcnNpb24iOjIsImFwcElkIjoibWFyaW1vLWQyYmNmODllNjM3NCIsImNlbGwiOnsiaW5kZXgiOjEsImh0bWwiOiI8bWFyaW1vLWlzbGFuZFxuICAgIGRhdGEtYXBwLWlkPVwibWFyaW1vLWQyYmNmODllNjM3NFwiXG4gICAgZGF0YS1jZWxsLWlkPVwiTUpVZVwiXG4gICAgZGF0YS1yZWFjdGl2ZT1cInRydWVcIlxuPlxuICAgIDxtYXJpbW8tY2VsbC1vdXRwdXQ-XG4gICAgPG1hcmltby1taW1lLXJlbmRlcmVyIGRhdGEtbWltZT0nJnF1b3Q7dGV4dC9tYXJrZG93biZxdW90OycgZGF0YS1kYXRhPScmcXVvdDsmIzkyO3UwMDNjc3BhbiBjbGFzcz0mIzkyOyZxdW90O21hcmtkb3duIHByb3NlIGRhcms6cHJvc2UtaW52ZXJ0IGNvbnRlbnRzJiM5MjsmcXVvdDsmIzkyO3UwMDNlJiM5Mjt1MDAzY3NwYW4gY2xhc3M9JiM5MjsmcXVvdDtwYXJhZ3JhcGgmIzkyOyZxdW90OyYjOTI7dTAwM2VDZW50cmUtb2YtbWFzcyBhdCBSID0gMjUuMDAmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJiM5MjtuJiM5Mjt1MDAzY3NwYW4gY2xhc3M9JiM5MjsmcXVvdDtwYXJhZ3JhcGgmIzkyOyZxdW90OyYjOTI7dTAwM2UmIzkyO3UwMDNjbWFyaW1vLXRleCBjbGFzcz0mIzkyOyZxdW90O2FyaXRobWF0ZXgmIzkyOyZxdW90OyYjOTI7dTAwM2V8fChtfHwpJiM5Mjt1MDAzYy9tYXJpbW8tdGV4JiM5Mjt1MDAzZSA9IDEuMDAga2cmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJiM5MjtuJiM5Mjt1MDAzY3NwYW4gY2xhc3M9JiM5MjsmcXVvdDtwYXJhZ3JhcGgmIzkyOyZxdW90OyYjOTI7dTAwM2UmIzkyO3UwMDNjbWFyaW1vLXRleCBjbGFzcz0mIzkyOyZxdW90O2FyaXRobWF0ZXgmIzkyOyZxdW90OyYjOTI7dTAwM2V8fChNfHwpJiM5Mjt1MDAzYy9tYXJpbW8tdGV4JiM5Mjt1MDAzZSA9IDEuMDAga2cmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJiM5MjtuJiM5Mjt1MDAzY3NwYW4gY2xhc3M9JiM5MjsmcXVvdDtwYXJhZ3JhcGgmIzkyOyZxdW90OyYjOTI7dTAwM2VSZWR1Y2VkIG1hc3MgJiM5Mjt1MDAzY21hcmltby10ZXggY2xhc3M9JiM5MjsmcXVvdDthcml0aG1hdGV4JiM5MjsmcXVvdDsmIzkyO3UwMDNlfHwoJiM5MjsmIzkyO211fHwpJiM5Mjt1MDAzYy9tYXJpbW8tdGV4JiM5Mjt1MDAzZSA9IDAuNTAga2cmIzkyO3UwMDNjL3NwYW4mIzkyO3UwMDNlJiM5Mjt1MDAzYy9zcGFuJiM5Mjt1MDAzZSZxdW90Oyc-PC9tYXJpbW8tbWltZS1yZW5kZXJlcj5cbiAgICA8L21hcmltby1jZWxsLW91dHB1dD5cbiAgICA8bWFyaW1vLWNlbGwtY29kZSBoaWRkZW4-bSUyMCUzRCUyMDEuMCUwQW1hc3MlMjAlM0QlMjAxMC4wKiooTS52YWx1ZSklMEFSJTIwJTNEJTIwKG1hc3MlMjAqJTIwck0lMjAlMkIlMjBtJTIwKiUyMHJtKSUyMCUyRiUyMChtYXNzJTIwJTJCJTIwbSklMEFtby5tZChmJycnJTBBQ2VudHJlLW9mLW1hc3MlMjBhdCUyMFIlMjAlM0QlMjAlN0JSJTNBLjJmJTdEJTBBJTBBJTI0bSUyNCUyMCUzRCUyMCU3Qm0lM0EuMmYlN0QlMjBrZyUwQSUwQSUyNE0lMjQlMjAlM0QlMjAlN0JtYXNzJTNBLjJmJTdEJTIwa2clMEElMEFSZWR1Y2VkJTIwbWFzcyUyMCUyNCU1Q211JTI0JTIwJTNEJTIwJTdCbWFzcyUyMColMjBtJTIwJTJGJTIwKG1hc3MlMjAlMkIlMjBtKSUzQS4yZiU3RCUyMGtnJycnKTwvbWFyaW1vLWNlbGwtY29kZT5cbjwvbWFyaW1vLWlzbGFuZD4iLCJvcHRpb25zIjp7Imxhbmd1YWdlIjoicHl0aG9uIiwicmVuZGVyIjp7InNvdXJjZSI6ZmFsc2UsIm91dHB1dCI6dHJ1ZSwiaW5jbHVkZSI6dHJ1ZSwiZWRpdG9yIjpmYWxzZSwiZXJyb3IiOnRydWUsInNlcnZlck91dHB1dCI6dHJ1ZX0sImV4ZWN1dGlvbiI6eyJlbmFibGVkIjp0cnVlfSwibWFyaW1vIjp7ImRpc2FibGVkIjpmYWxzZSwidW5wYXJzYWJsZSI6ZmFsc2V9fX19" data-marimo-payload-encoding="base64url" data-marimo-theme-mode="auto"></marimo-quarto-island>
 <p>The reduced mass <span class="math inline">\(\mu\)</span> approaches the value of <span class="math inline">\(m\)</span> when <span class="math inline">\(M \gg m\)</span>.</p>
 </div>
@@ -2084,11 +2028,34 @@ Note
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2097,8 +2064,72 @@ Note
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2112,6 +2143,7 @@ Note
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2274,44 +2306,54 @@ Note
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2410,7 +2452,10 @@ Note
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./fields.html" class="pagination-link" aria-label="Fields">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fields</span></span>

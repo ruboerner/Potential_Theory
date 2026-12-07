@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./complex.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a64dc35aab21b41e415ca1946024e1fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-230b65597ab376890ae7edcd7a340362.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -119,17 +140,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./hilbert.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Hilbert Transform</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./hilbert.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Hilbert Transform</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -140,7 +161,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Theory of Potential Field Methods in Geophysics</a> 
@@ -167,13 +188,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Mathematical foundations</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Mathematical foundations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fields.html" class="sidebar-item-text sidebar-link">
@@ -184,13 +202,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Newton potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Newton potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./gravpotential.html" class="sidebar-item-text sidebar-link">
@@ -237,13 +252,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Two-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Two-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./line_of_mass.html" class="sidebar-item-text sidebar-link">
@@ -284,13 +296,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Three-dimensional problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Three-dimensional problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./three-dimensional-problems.html" class="sidebar-item-text sidebar-link">
@@ -301,13 +310,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Dipole potential</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Dipole potential</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./electricaldipole.html" class="sidebar-item-text sidebar-link">
@@ -330,13 +336,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Spherical harmonics</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Spherical harmonics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./spherical-intro.html" class="sidebar-item-text sidebar-link">
@@ -371,13 +374,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">Boundary value problems</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Boundary value problems</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./bvp-intro.html" class="sidebar-item-text sidebar-link">
@@ -452,7 +452,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -470,9 +470,9 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./hilbert.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Hilbert Transform</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./line_of_mass.html">Two-dimensional problems</a></li><li class="breadcrumb-item"><a href="./hilbert.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Hilbert Transform</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Hilbert Transform</span></h1>
 </div>
@@ -494,51 +494,21 @@ window.Quarto = {
 <section id="representation-of-the-potential-gradient-in-the-complex-plane" class="level2" data-number="14.1">
 <h2 data-number="14.1" class="anchored" data-anchor-id="representation-of-the-potential-gradient-in-the-complex-plane"><span class="header-section-number">14.1</span> Representation of the Potential Gradient in the Complex Plane</h2>
 <p>Let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> denote the real and imaginary parts of a complex-valued function of the complex variable <span class="math inline">\(z = x + i y\)</span>, with <span class="math inline">\(f(x + iy) = u(x,y) + iv(x,y)\)</span>. The functions <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are real-valued and differentiable at every point in an open subset <span class="math inline">\(\Omega \subset \mathbb{C}\)</span>. These functions map from <span class="math inline">\(\mathbb{R}^2\)</span> to <span class="math inline">\(\mathbb{R}\)</span>.</p>
-<p>A function <span class="math inline">\(f: \mathbb{C} \to \mathbb{C}\)</span>, <span class="math inline">\(f(z) = u + iv\)</span>, defined in a domain <span class="math inline">\(\Omega\)</span>, is called <em>holomorphic</em> if the real-valued functions <span class="math inline">\(u(x,y)\)</span> and <span class="math inline">\(v(x,y)\)</span> are continuously differentiable in <span class="math inline">\(\Omega\)</span>, and their partial derivatives satisfy the relations <span class="math display">\[
-\begin{align}
+<p>A function <span class="math inline">\(f: \mathbb{C} \to \mathbb{C}\)</span>, <span class="math inline">\(f(z) = u + iv\)</span>, defined in a domain <span class="math inline">\(\Omega\)</span>, is called <em>holomorphic</em> if the real-valued functions <span class="math inline">\(u(x,y)\)</span> and <span class="math inline">\(v(x,y)\)</span> are continuously differentiable in <span class="math inline">\(\Omega\)</span>, and their partial derivatives satisfy the relations <span class="math display">\[\begin{align}
 u_x &amp; = +v_y, \\
 u_y &amp; = -v_x,
-\end{align}
-\]</span> at every point in <span class="math inline">\(\Omega\)</span>. These are the <em>Cauchy-Riemann differential equations</em> (CRD).</p>
+\end{align}\]</span> at every point in <span class="math inline">\(\Omega\)</span>. These are the <em>Cauchy-Riemann differential equations</em> (CRD).</p>
 <p>Consider a function <span class="math inline">\(f: \mathbb{C} \mapsto \mathbb{C}\)</span>. We want to demonstrate that this function is complex differentiable and holomorphic.</p>
 <p>Definition of the derivative:</p>
-<p><span class="math display">\[
-f'(z) = \lim_{ h \to 0 } \frac{f(z + h) - f(z)}{h}
-\]</span> What does this limit mean by thinking of the real and imaginary parts separately? Let’s replace <span class="math inline">\(z\)</span> with <span class="math inline">\(x+iy\)</span>: <span class="math display">\[
-f'(x +iy) = \lim_{ h \to 0 } \frac{f(x + iy + h) - f(x + iy)}{h}
-\]</span> Now <span class="math inline">\(h\)</span> is also a complex number. Replace <span class="math inline">\(h\)</span> by <span class="math inline">\(a + ib\)</span> and take the limit as <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> together approach <span class="math inline">\(0\)</span>:</p>
-<p><span class="math display">\[
-f'(x +iy) = \lim_{ (a,b) \to (0,0) } \frac{f(x + iy + a + ib) - f(x + iy)}{a + ib}
-\]</span> Now introduce a new function <span class="math inline">\(F: \mathbb{R}^{2} \mapsto \mathbb{C}\)</span> that <span class="math inline">\(F(x,y) = f(x + iy)\)</span>. <span class="math inline">\(F\)</span> is a function of two real variables, <span class="math inline">\(f\)</span> is a function of a single complex variable.</p>
-<p><span class="math display">\[
-f'(x +iy) = \lim_{ (a,b) \to (0,0) } \frac{F(x + a, y + b) - F(x, y)}{a + ib}
-\]</span> If that limit exists, then it is equal to the same limit when we just restrict to moving aong the real axis, i.e., when we approach <span class="math inline">\((0,0)\)</span> just along the real axis. We set <span class="math inline">\(b=0\)</span> and write <span class="math display">\[
-f'(x +iy) = \lim_{ a \to 0, b=0 } \frac{F(x + a, y + b) - F(x, y)}{a + ib}
-\]</span> This is a restricted situation, but if the limit exists for <span class="math inline">\((a,b) \to (0,0)\)</span> then this limit must also exist and approach to the same quantity. <span class="math display">\[
-f'(x +iy) = \lim_{ a \to 0 } \frac{F(x + a, y) - F(x, y)}{a} = \frac{\partial F}{\partial x}(x,y)
-\]</span> Now we repeat the same story and instead of restricting to the real axis we restrict to the imaginary axis. <span class="math display">\[
-f'(x +iy) = \lim_{ a = 0, b \to 0 } \frac{F(x + a, y + b) - F(x, y)}{a + ib}
-\]</span> <span class="math display">\[
-f'(x +iy) = \lim_{ b \to 0 } \frac{F(x, y + b) - F(x, y)}{ib} = \frac{1}{i}\frac{\partial F}{\partial y}(x,y)
-\]</span> If these limits are the same, then <span class="math display">\[
-\frac{\partial F}{\partial x}(x,y) = \frac{1}{i} \frac{\partial F}{\partial y}(x,y)
-\]</span> Now introduce two new functions: <span class="math inline">\(u: \mathbb{R}^{2} \to \mathbb{R}\)</span> and <span class="math inline">\(v: \mathbb{R}^{2} \to \mathbb{R}\)</span>, such that <span class="math display">\[
-F(x,y) = u(x,y) + i v(x,y)
-\]</span> Now expand out the partial derivative <span class="math display">\[
-\frac{\partial u}{\partial x} + i \frac{\partial v}{\partial x} = \frac{1}{i} \frac{\partial F}{\partial y}(x,y) = \frac{1}{i}\left( \frac{\partial u}{\partial y} + i \frac{\partial v}{\partial y} \right) = \left( \frac{1}{i}\frac{\partial u}{\partial y} + \frac{\partial v}{\partial y} \right)
-\]</span> and equate the real and imaginary parts <span class="math display">\[
-\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y} \qquad \frac{1}{i} \frac{\partial u}{\partial y} = i \frac{\partial v}{\partial x}
-\]</span> which become the <em>Cauchy-Riemann equations</em> <span class="math display">\[
-\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y} \qquad \frac{\partial u}{\partial y} = - \frac{\partial v}{\partial x}
-\]</span> A function is called <em>holomorphic</em> when these equation are satisfied. The stronger condition however is that <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are real differentiable functions <em>and</em> they satisfy the CRE.</p>
+<p><span class="math display">\[f'(z) = \lim_{ h \to 0 } \frac{f(z + h) - f(z)}{h}\]</span> What does this limit mean by thinking of the real and imaginary parts separately? Let’s replace <span class="math inline">\(z\)</span> with <span class="math inline">\(x+iy\)</span>: <span class="math display">\[f'(x +iy) = \lim_{ h \to 0 } \frac{f(x + iy + h) - f(x + iy)}{h}\]</span> Now <span class="math inline">\(h\)</span> is also a complex number. Replace <span class="math inline">\(h\)</span> by <span class="math inline">\(a + ib\)</span> and take the limit as <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> together approach <span class="math inline">\(0\)</span>:</p>
+<p><span class="math display">\[f'(x +iy) = \lim_{ (a,b) \to (0,0) } \frac{f(x + iy + a + ib) - f(x + iy)}{a + ib}\]</span> Now introduce a new function <span class="math inline">\(F: \mathbb{R}^{2} \mapsto \mathbb{C}\)</span> that <span class="math inline">\(F(x,y) = f(x + iy)\)</span>. <span class="math inline">\(F\)</span> is a function of two real variables, <span class="math inline">\(f\)</span> is a function of a single complex variable.</p>
+<p><span class="math display">\[f'(x +iy) = \lim_{ (a,b) \to (0,0) } \frac{F(x + a, y + b) - F(x, y)}{a + ib}\]</span> If that limit exists, then it is equal to the same limit when we just restrict to moving aong the real axis, i.e., when we approach <span class="math inline">\((0,0)\)</span> just along the real axis. We set <span class="math inline">\(b=0\)</span> and write <span class="math display">\[f'(x +iy) = \lim_{ a \to 0, b=0 } \frac{F(x + a, y + b) - F(x, y)}{a + ib}\]</span> This is a restricted situation, but if the limit exists for <span class="math inline">\((a,b) \to (0,0)\)</span> then this limit must also exist and approach to the same quantity. <span class="math display">\[f'(x +iy) = \lim_{ a \to 0 } \frac{F(x + a, y) - F(x, y)}{a} = \frac{\partial F}{\partial x}(x,y)\]</span> Now we repeat the same story and instead of restricting to the real axis we restrict to the imaginary axis. <span class="math display">\[f'(x +iy) = \lim_{ a = 0, b \to 0 } \frac{F(x + a, y + b) - F(x, y)}{a + ib}\]</span> <span class="math display">\[f'(x +iy) = \lim_{ b \to 0 } \frac{F(x, y + b) - F(x, y)}{ib} = \frac{1}{i}\frac{\partial F}{\partial y}(x,y)\]</span> If these limits are the same, then <span class="math display">\[\frac{\partial F}{\partial x}(x,y) = \frac{1}{i} \frac{\partial F}{\partial y}(x,y)\]</span> Now introduce two new functions: <span class="math inline">\(u: \mathbb{R}^{2} \to \mathbb{R}\)</span> and <span class="math inline">\(v: \mathbb{R}^{2} \to \mathbb{R}\)</span>, such that <span class="math display">\[F(x,y) = u(x,y) + i v(x,y)\]</span> Now expand out the partial derivative <span class="math display">\[\frac{\partial u}{\partial x} + i \frac{\partial v}{\partial x} = \frac{1}{i} \frac{\partial F}{\partial y}(x,y) = \frac{1}{i}\left( \frac{\partial u}{\partial y} + i \frac{\partial v}{\partial y} \right) = \left( \frac{1}{i}\frac{\partial u}{\partial y} + \frac{\partial v}{\partial y} \right)\]</span> and equate the real and imaginary parts <span class="math display">\[\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y} \qquad \frac{1}{i} \frac{\partial u}{\partial y} = i \frac{\partial v}{\partial x}\]</span> which become the <em>Cauchy-Riemann equations</em> <span class="math display">\[\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y} \qquad \frac{\partial u}{\partial y} = - \frac{\partial v}{\partial x}\]</span> A function is called <em>holomorphic</em> when these equation are satisfied. The stronger condition however is that <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are real differentiable functions <em>and</em> they satisfy the CRE.</p>
 </section>
 <section id="application-to-gravitational-potential" class="level2" data-number="14.2">
 <h2 data-number="14.2" class="anchored" data-anchor-id="application-to-gravitational-potential"><span class="header-section-number">14.2</span> Application to Gravitational Potential</h2>
 <p>Let <span class="math inline">\(V_y(y,z) := \partial_y V(y,z)\)</span>, and <span class="math inline">\(V_{yy} := \partial^2_{yy}V(y,z)\)</span>, etc., denote the partial derivatives of the gravitational potential in the respective coordinate directions.</p>
-<p>Due to the properties <span class="math display">\[\nabla \times \mathbf{g} = \mathbf{0},\]</span> and <span class="math display">\[\Delta V = 0,\]</span> the <em>Cauchy-Riemann</em> differential equations <span class="math display">\[
-V_{yz} - V_{zy} = 0 \qquad \text{and} \qquad V_{yy} + V_{zz} = 0
-\]</span> hold.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Correspondence between CR and gravity">
+<p>Due to the properties <span class="math display">\[\nabla \times \mathbf{g} = \mathbf{0},\]</span> and <span class="math display">\[\Delta V = 0,\]</span> the <em>Cauchy-Riemann</em> differential equations <span class="math display">\[V_{yz} - V_{zy} = 0 \qquad \text{and} \qquad V_{yy} + V_{zz} = 0\]</span> hold.</p>
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -596,22 +566,14 @@ V_{yz} - V_{zy} = 0 \qquad \text{and} \qquad V_{yy} + V_{zz} = 0
 <p>We say that <span class="math inline">\(G(s)\)</span> is <em>regular</em> or <em>holomorphic</em>.</p>
 <p>The functions <span class="math inline">\(V_y\)</span> and <span class="math inline">\(V_z\)</span> depend on <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span>, i.e., <span class="math inline">\(V_y = V_y(y, z)\)</span> and <span class="math inline">\(V_z = V_z(y, z)\)</span>.</p>
 <p>In the complex plane, the real coordinates <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span> are combined into a complex coordinate <span class="math inline">\(s = z + iy\)</span>.</p>
-<p>Thus, we obtain the regular function <span class="math inline">\(G : \mathbb{C} \to \mathbb{C}\)</span> <span class="math display">\[
-G(s) = V_y(s) + i V_z(s).
-\]</span></p>
+<p>Thus, we obtain the regular function <span class="math inline">\(G : \mathbb{C} \to \mathbb{C}\)</span> <span class="math display">\[G(s) = V_y(s) + i V_z(s).\]</span></p>
 <section id="gravitational-acceleration-in-mathbbr" class="level3" data-number="14.2.1">
 <h3 data-number="14.2.1" class="anchored" data-anchor-id="gravitational-acceleration-in-mathbbr"><span class="header-section-number">14.2.1</span> Gravitational Acceleration in <span class="math inline">\(\mathbb{R}\)</span></h3>
-<p>With <span class="math inline">\(r^2 = (y - y')^2 + (z - z')^2\)</span>, the components of the gravitational acceleration are given by <span class="math display">\[
-V_y(y, z) = - 2 f \rho \iint_A \frac{y - y'}{r^2} \, dy' \, dz'
-\]</span> and <span class="math display">\[
-V_z(y, z) = - 2 f \rho \iint_A \frac{z - z'}{r^2} \, dy' \, dz'.
-\]</span></p>
+<p>With <span class="math inline">\(r^2 = (y - y')^2 + (z - z')^2\)</span>, the components of the gravitational acceleration are given by <span class="math display">\[V_y(y, z) = - 2 f \rho \iint_A \frac{y - y'}{r^2} \, dy' \, dz'\]</span> and <span class="math display">\[V_z(y, z) = - 2 f \rho \iint_A \frac{z - z'}{r^2} \, dy' \, dz'.\]</span></p>
 </section>
 <section id="gravitational-acceleration-in-mathbbc" class="level3" data-number="14.2.2">
 <h3 data-number="14.2.2" class="anchored" data-anchor-id="gravitational-acceleration-in-mathbbc"><span class="header-section-number">14.2.2</span> Gravitational Acceleration in <span class="math inline">\(\mathbb{C}\)</span></h3>
-<p>The gravitational acceleration in the complex plane can be expressed as <span class="math display">\[
-G(s) = -2 f \rho i \iint_A \frac{1}{s - s'} \, dy' \, dz'.
-\]</span></p>
+<p>The gravitational acceleration in the complex plane can be expressed as <span class="math display">\[G(s) = -2 f \rho i \iint_A \frac{1}{s - s'} \, dy' \, dz'.\]</span></p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -623,24 +585,14 @@ Note
 </div>
 <div class="callout-body-container callout-body">
 <p>Note that with <span class="math inline">\(s = z + iy\)</span>, <span class="math inline">\(s' = z' + iy'\)</span> follows</p>
-<p><span class="math display">\[
-s - s' = (z - z') + i(y - y').
-\]</span> With complex conjugation we get <span class="math display">\[
-\overline{s - s'} = (z - z') - i(y - y'),
-\]</span> such that <span class="math display">\[
-|s|^2 = s \cdot \overline{s}.
-\]</span></p>
+<p><span class="math display">\[s - s' = (z - z') + i(y - y').\]</span> With complex conjugation we get <span class="math display">\[\overline{s - s'} = (z - z') - i(y - y'),\]</span> such that <span class="math display">\[|s|^2 = s \cdot \overline{s}.\]</span></p>
 </div>
 </div>
 </section>
 <section id="computation-of-g-in-a-source-free-region" class="level3" data-number="14.2.3">
 <h3 data-number="14.2.3" class="anchored" data-anchor-id="computation-of-g-in-a-source-free-region"><span class="header-section-number">14.2.3</span> Computation of <span class="math inline">\(G\)</span> in a Source-Free Region</h3>
-<p>Using the <em>Cauchy Integral Formula</em>, we find: Let <span class="math inline">\(G : \Omega \to \mathbb{C}\)</span> be regular in a domain <span class="math inline">\(\Omega\)</span>, and let <span class="math inline">\(C : [a, b] \to \Omega \setminus \{z_0\}\)</span> be a closed, positively oriented, piecewise <span class="math inline">\(C^1\)</span>-continuous curve enclosing <span class="math inline">\(z_0 \in \Omega\)</span>. Then, <span class="math display">\[
-G(z_0) = \frac{1}{2 \pi i} \oint_C \frac{G(z)}{z - z_0} \, \mathrm{d}z.
-\]</span> The values on the boundary completely determine those inside <span class="math inline">\(C\)</span>.</p>
-<p>If <span class="math inline">\(z_0\)</span> is located on <span class="math inline">\(C\)</span>, then the CIF reduces to <span class="math display">\[
-G(z_0) = \frac{1}{ \pi i} \oint_C \frac{G(z)}{z - z_0} \, \mathrm{d}z.
-\]</span></p>
+<p>Using the <em>Cauchy Integral Formula</em>, we find: Let <span class="math inline">\(G : \Omega \to \mathbb{C}\)</span> be regular in a domain <span class="math inline">\(\Omega\)</span>, and let <span class="math inline">\(C : [a, b] \to \Omega \setminus \{z_0\}\)</span> be a closed, positively oriented, piecewise <span class="math inline">\(C^1\)</span>-continuous curve enclosing <span class="math inline">\(z_0 \in \Omega\)</span>. Then, <span class="math display">\[G(z_0) = \frac{1}{2 \pi i} \oint_C \frac{G(z)}{z - z_0} \, \mathrm{d}z.\]</span> The values on the boundary completely determine those inside <span class="math inline">\(C\)</span>.</p>
+<p>If <span class="math inline">\(z_0\)</span> is located on <span class="math inline">\(C\)</span>, then the CIF reduces to <span class="math display">\[G(z_0) = \frac{1}{ \pi i} \oint_C \frac{G(z)}{z - z_0} \, \mathrm{d}z.\]</span></p>
 </section>
 <section id="how-to-choose-the-integration-path" class="level3" data-number="14.2.4">
 <h3 data-number="14.2.4" class="anchored" data-anchor-id="how-to-choose-the-integration-path"><span class="header-section-number">14.2.4</span> How to Choose the Integration Path?</h3>
@@ -658,16 +610,8 @@ Figure&nbsp;14.1: Choice of the integration path
 </section>
 <section id="derivation-of-the-hilbert-transform" class="level3" data-number="14.2.5">
 <h3 data-number="14.2.5" class="anchored" data-anchor-id="derivation-of-the-hilbert-transform"><span class="header-section-number">14.2.5</span> Derivation of the Hilbert Transform</h3>
-<p>We separate real and imaginary parts of <span class="math inline">\(G\)</span> and obtain the <em>Hilbert Transform Pair</em> <span class="math display">\[
-V_y(y) = +\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{V_z(y')}{y' - y} \, dy'
-\]</span> and <span class="math display">\[
-V_z(y) = -\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{V_y(y')}{y' - y} \, dy'.
-\]</span></p>
-<p>Recognizing these as convolution integrals: <span class="math display">\[
-V_y(y) = -\frac{1}{\pi y} \ast V_z(y) = +\mathcal{H}\{V_z(y)\},
-\]</span> and <span class="math display">\[
-V_z(y) = +\frac{1}{\pi y} \ast V_y(y) = -\mathcal{H}\{V_y(y)\}.
-\]</span></p>
+<p>We separate real and imaginary parts of <span class="math inline">\(G\)</span> and obtain the <em>Hilbert Transform Pair</em> <span class="math display">\[V_y(y) = +\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{V_z(y')}{y' - y} \, dy'\]</span> and <span class="math display">\[V_z(y) = -\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{V_y(y')}{y' - y} \, dy'.\]</span></p>
+<p>Recognizing these as convolution integrals: <span class="math display">\[V_y(y) = -\frac{1}{\pi y} \ast V_z(y) = +\mathcal{H}\{V_z(y)\},\]</span> and <span class="math display">\[V_z(y) = +\frac{1}{\pi y} \ast V_y(y) = -\mathcal{H}\{V_y(y)\}.\]</span></p>
 <p>In the spectral domain, convolution becomes multiplication.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -679,19 +623,15 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Note that <span class="math display">\[
-\mathcal{H}(\mathcal{H}(u))(t) = -u(t),
-\]</span> which follows from the effect of the Hilbert transform on the Fourier transform of <span class="math inline">\(u(t)\)</span> (see next section).</p>
+<p>Note that <span class="math display">\[\mathcal{H}(\mathcal{H}(u))(t) = -u(t),\]</span> which follows from the effect of the Hilbert transform on the Fourier transform of <span class="math inline">\(u(t)\)</span> (see next section).</p>
 </div>
 </div>
 </section>
 <section id="what-is-the-fourier-spectrum-of--frac1pi-y" class="level3" data-number="14.2.6">
 <h3 data-number="14.2.6" class="anchored" data-anchor-id="what-is-the-fourier-spectrum-of--frac1pi-y"><span class="header-section-number">14.2.6</span> What is the Fourier Spectrum of <span class="math inline">\(-\frac{1}{\pi y}\)</span>?</h3>
-<p><span class="math display">\[
--\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{e^{-i k y}}{y} \, dy = i \, \mathrm{sign}(k).
-\]</span></p>
+<p><span class="math display">\[-\frac{1}{\pi} \int\limits_{-\infty}^\infty \frac{e^{-i k y}}{y} \, dy = i \, \mathrm{sign}(k).\]</span></p>
 <p>Derivation using the <em>Residue Theorem in Complex Analysis</em>: Replace <span class="math inline">\(\frac{1}{y}\)</span> with <span class="math inline">\(\lim_{a \to 0} \frac{y}{y^2 + a^2}\)</span>, <span class="math inline">\(y = u + iv\)</span>, apply the Residue Theorem, and integrate around poles <span class="math inline">\(+ia\)</span> and <span class="math inline">\(-ia\)</span>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Fourier spectrum of the Hilbert transform operator">
+<div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -701,21 +641,11 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The goal is to find <span class="math display">\[
-\mathcal F\{ -\frac{1}{\pi y}, k\} = -\frac{1}{\pi} \int_{-\infty}^\infty \frac{e^{-i k y}}{y}\, \dd y.
-\]</span> We replace <span class="math inline">\(\frac{1}{y}\)</span> with <span class="math inline">\(\frac{y}{y^2 + a^2}\)</span> and evaluate the integral in the limit <span class="math display">\[
-\lim_{a \to 0} \int_{-\infty}^\infty \frac{y}{y^2 + a^2} e^{-i k y}\, \dd y.
-\]</span> The integrand is a complex function of <span class="math inline">\(y = u + iv\)</span>, hence <span class="math display">\[
-e^{-iky}=e^{-iku}e^{+kv}
-\]</span> The roots of the polynomial in the denominator are at <span class="math inline">\(y=\pm ia\)</span>.</p>
-<p>We use the residual theorem for a simple pole <span class="math display">\[
-\text{Res} f(y) = \lim_{y \to y_{\text{pole}}}(y - y_{\text{pole}}) f(y) = \frac{1}{2 \pi i} \oint f(y) \, \dd y.
-\]</span> Since the path of integration is arbitrary, we choose a path such that <span class="math display">\[
-f(y) \to 0 \begin{cases}
+<p>The goal is to find <span class="math display">\[\mathcal F\{ -\frac{1}{\pi y}, k\} = -\frac{1}{\pi} \int_{-\infty}^\infty \frac{e^{-i k y}}{y}\, \dd y.\]</span> We replace <span class="math inline">\(\frac{1}{y}\)</span> with <span class="math inline">\(\frac{y}{y^2 + a^2}\)</span> and evaluate the integral in the limit <span class="math display">\[\lim_{a \to 0} \int_{-\infty}^\infty \frac{y}{y^2 + a^2} e^{-i k y}\, \dd y.\]</span> The integrand is a complex function of <span class="math inline">\(y = u + iv\)</span>, hence <span class="math display">\[e^{-iky}=e^{-iku}e^{+kv}\]</span> The roots of the polynomial in the denominator are at <span class="math inline">\(y=\pm ia\)</span>.</p>
+<p>We use the residual theorem for a simple pole <span class="math display">\[\text{Res} f(y) = \lim_{y \to y_{\text{pole}}}(y - y_{\text{pole}}) f(y) = \frac{1}{2 \pi i} \oint f(y) \, \dd y.\]</span> Since the path of integration is arbitrary, we choose a path such that <span class="math display">\[f(y) \to 0 \begin{cases}
 k&lt;0 \text{ and } v \to +\infty \\
 k&lt;0 \text{ and } v \to -\infty
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 <p>This reduces the integration to the real <span class="math inline">\(y\)</span>-axis from <span class="math inline">\(-\infty\)</span> to <span class="math inline">\(+\infty\)</span>.</p>
 <div id="fig-integration-hilbert" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -727,28 +657,20 @@ Figure&nbsp;14.2: Path of integration around the pole at <span class="math inlin
 </figcaption>
 </figure>
 </div>
-<p>For <span class="math inline">\(k&lt;0\)</span> we enclose the pole at <span class="math inline">\(y=-ia\)</span> and integrate clock-wise (sign!) <span class="math display">\[
-\int_{-\infty}^\infty \frac{y}{y^2 + a^2} e^{-i k y}\, \dd y =
+<p>For <span class="math inline">\(k&lt;0\)</span> we enclose the pole at <span class="math inline">\(y=-ia\)</span> and integrate clock-wise (sign!) <span class="math display">\[\int_{-\infty}^\infty \frac{y}{y^2 + a^2} e^{-i k y}\, \dd y =
 -\oint \frac{y}{y^2 + a^2} e^{-i k y}\, \dd y =
--2 \pi i \text{Res} f(y).
-\]</span></p>
-<p><span class="math display">\[
-\begin{align}
+-2 \pi i \text{Res} f(y).\]</span></p>
+<p><span class="math display">\[\begin{align}
 -2 \pi i \text{Res}f(y) &amp; = -2 \pi i \lim_{y \to -ia} (y+ia)f(y) \\
 &amp; = -2 \pi i \lim_{y \to -ia} (y+ia) \frac{y e^{-i k y}}{(y-ia)(y+ia)} \\
 &amp; = -2 \pi i \frac{-ia e^{+i^2 k a}}{-ia -ia} \\
 &amp; = -\pi i e^{-ka}
-\end{align}
-\]</span> Now <span class="math display">\[
-\lim_{a\to 0} (- \pi i e^{-ka}) = -\pi i,
-\]</span> which leads to the final result <span class="math display">\[
--\frac{1}{\pi} \int_{-\infty}^\infty \frac{e^{-i k y}}{y}\, \dd y =
+\end{align}\]</span> Now <span class="math display">\[\lim_{a\to 0} (- \pi i e^{-ka}) = -\pi i,\]</span> which leads to the final result <span class="math display">\[-\frac{1}{\pi} \int_{-\infty}^\infty \frac{e^{-i k y}}{y}\, \dd y =
 \begin{Bmatrix}
 +i \qif k&gt;0 \\
 -i \qif k&lt;0
 \end{Bmatrix}
-= i \, \text{sign}(k).
-\]</span></p>
+= i \, \text{sign}(k).\]</span></p>
 </div>
 </div>
 <p>Thus, the spectrum of <span class="math inline">\(-\frac{1}{\pi y}\)</span> is <span class="math inline">\(i \, \mathrm{sign}(k)\)</span>!</p>
@@ -766,18 +688,14 @@ Important
 </div>
 </div>
 <p>The Hilbert transform is a multiplier operator. The multiplier is <span class="math inline">\(\Phi_H(k) = -i \, \mathrm{sign}(k)\)</span>, where <span class="math inline">\(\mathrm{sign}\)</span> is the signum function.</p>
-<p>By Euler’s formula, <span class="math display">\[
-\Phi_H(k) =
+<p>By Euler’s formula, <span class="math display">\[\Phi_H(k) =
 \begin{cases}
 +i = e^{+i\pi/2} &amp; \qfor k &lt; 0 \\
 0 &amp; \qfor k = 0 \\
 -i = e^{-i\pi/2} &amp; \qfor k &gt; 0
-\end{cases}
-\]</span></p>
-<p>The Hilbert transform has the effect of shifting the phase of the negative wavenumber components of the signal by +90<span class="math inline">\(\textdegree\)</span> and the phase of the positive wavenumber components by -90<span class="math inline">\(\textdegree\)</span>.</p>
-<p>When applied twice, the phase of the negative and positive wavenumber components are shifted by +180<span class="math inline">\(\textdegree\)</span> and -180<span class="math inline">\(\textdegree\)</span>, resp., which are equivalent amounts. The signal is negated, because <span class="math display">\[
-(\Phi_H(k))^2 = e^{\pm i \pi} = -1 \qfor k \ne 0.
-\]</span></p>
+\end{cases}\]</span></p>
+<p>The Hilbert transform has the effect of shifting the phase of the negative wavenumber components of the signal by +90<span class="math inline">\(^\circ\)</span> and the phase of the positive wavenumber components by -90<span class="math inline">\(^\circ\)</span>.</p>
+<p>When applied twice, the phase of the negative and positive wavenumber components are shifted by +180<span class="math inline">\(^\circ\)</span> and -180<span class="math inline">\(^\circ\)</span>, resp., which are equivalent amounts. The signal is negated, because <span class="math display">\[(\Phi_H(k))^2 = e^{\pm i \pi} = -1 \qfor k \ne 0.\]</span></p>
 
 
 </section>
@@ -858,11 +776,34 @@ Important
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -871,8 +812,72 @@ Important
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -886,6 +891,7 @@ Important
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1048,44 +1054,54 @@ Important
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1184,7 +1200,10 @@ Important
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./complex.html" class="pagination-link" aria-label="Introduction to Complex Analysis">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Introduction to Complex Analysis</span></span>
