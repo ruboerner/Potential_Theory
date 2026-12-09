@@ -1,0 +1,67 @@
+---
+title: "Spectral representation of the potential and its derivatives"
+---
+
+We consider the 2-D potential $V(y,z)$.
+
+The potential $V$ has in $z<0$ the _Fourier representation_
+$$
+V(y,z) = \frac{1}{2 \pi} \int _{-\infty}^{\infty} S(k_{y}) e^{ |k_{y}|z } e^{ i k_{y} y } \, \mathrm{d}k_{y} 
+$$
+with
+- $k_{y}$ spatial wavenumber
+- $S(k_{y})$ the spectrum of $V$ in $z=0$.
+
+Differentiation under the integral verifies that $\Delta V = 0$ for $z \to -\infty$.
+
+The benefit is that we can simplify many calculations in the spectral domain.
+
+A convolution in the spatial domain can equivalently expressed as a mutiplication in the Fourier domain.
+
+## Example: Spatial derivatives of $V$
+
+The partial derivative of the potential w.r.t. $z$ is
+$$
+V_{z} := \frac{ \partial V(y,z) }{ \partial z } =
+\frac{1}{2 \pi} \int _{-\infty}^{\infty} |k_{y}| S(k_{y}) e^{ |k_{y}|z } e^{ i k_{y} y } \, \mathrm{d}k_{y} .
+$$
+
+The spectrum of $V_{z}$ is
+$$
+S_{z}(k_{y}) = |k_{y}| S(k_{y}) = \Phi_{z}(k_{y}) S(k_{y}) = \mathcal{F}\left\{ V_{z}(y, 0) \right\} ,
+$$
+where
+$$
+\Phi_{z}(k_{y}) = |k_{y}|.
+$$
+is the _transfer function_ of the vertical derivative.
+
+Similarly, 
+$$
+\Phi_{y}(k_{y}) = i k_{y}
+$$
+is the transfer function of the horizontal derivative.
+
+## Applications
+
+### Upward continuation
+
+We can calculate a representation of the potential (or its partial derivatives) in a plane $z=-h$, $h>0$ using the relation
+$$
+V_{z}(y, -h) = \frac{1}{2 \pi} \int _{-\infty}^{\infty} S_{z}(k_{y}) e^{ -|k_{y}|h } e^{ i k_{y} y } \, \mathrm{d}k_{y} 
+$$
+with
+$$
+\Phi_{C}(k_{y}) = e^{ -|k_{y}| h }
+$$
+as the transfer function of the upward continuation.
+
+Note that $\Phi_{C}$ is a real-valued function: There is no change of the phase of $V_{z}$.
+
+Its effect is that of a low-pass filter: Large wavenumbers get attenuated much quicker than small wavenumbers. The attenuation of amplitudes is larger at greater height $h$.
+
+
+
+
+
+### Hilbert transform

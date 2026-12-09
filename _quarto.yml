@@ -40,6 +40,7 @@ book:
         - Talwani-Implementation.qmd
         - complex.qmd
         - hilbert.qmd
+        - spectral.qmd
         - hilbert_implementation.qmd
     - part: "Three-dimensional problems"
       chapters:
