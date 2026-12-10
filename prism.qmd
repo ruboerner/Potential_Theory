@@ -1,0 +1,356 @@
+---
+title: "The rectangular prism"
+jupyter: python3
+---
+
+The gravitational attraction of a homogeneous rectangular prism is one of the fundamental analytical solutions in gravity modelling. It is particularly important for discretizing three-dimensional density distributions into rectangular cells, calculating terrain corrections, and constructing sensitivity matrices for gravity inversion.
+
+The derivation starts from Newton's law of gravitation and leads to a closed-form expression involving logarithms and inverse trigonometric functions. The key mathematical insight is that the original volume integral can be reduced to an alternating sum of contributions evaluated at the eight corners of the prism.
+## Geometry and coordinate system
+
+We consider a rectangular prism of constant density $\rho$, occupying the volume
+$$
+\Omega = [x_{1}, x_{2}] \times [y_{1},y_{2}] \times [z_{1},z_{2}].
+$$
+Let the observation point be
+$$
+\mathbf{r}_{0} = (x_{0}, y_{0}, z_{0})
+$$
+and an arbitrary source point within the prism be
+$$
+\mathbf{r}' = (x', y', z').
+$$
+We adopt the geophysical convention of a positive downward-directed $z$-axis.
+For convenience, we introduce coordinates relative to the observation point,
+$$
+\begin{aligned} x&=x'-x_0,\\ y&=y'-y_0,\\ z&=z'-z_0, \end{aligned}
+$$
+such that the distance between the observation point and the source point becomes
+$$
+r=\sqrt{x^2+y^2+z^2}.
+$$
+In the following, the integration limits $X_{i}$, $Y_{j}$, $Z_{k}$ denote the corresponding relative coordinates of the prism boundaries:
+$$
+X_i=x_i-x_0,\qquad Y_j=y_j-y_0,\qquad Z_k=z_k-z_0.
+$$
+
+## Newton's law of gravitation
+
+An infinitesimal volume element
+$$
+\,\dd{V} = \,\dd{x}\,\dd{y}\,\dd{z}
+$$
+with mass
+$$
+\,\dd{m} = \rho \,\dd{V}
+$$
+produces the gravitational attraction
+$$
+\,\dd{\mathbf{g}} = f \rho \frac{\mathbf{r}' - \mathbf{r}}{| \mathbf{r}' - \mathbf{r} |^{3}}\,\dd{V},
+$$
+where $f$ denotes the gravitational constant.
+Integrating over the entire volume of the prism yields
+$$
+\mathbf{g}(\mathbf{r_{0}}) = f \rho \iiint_{\Omega} \frac{\mathbf{r}' - \mathbf{r}}{| \mathbf{r}' - \mathbf{r} |^{3}}\,\dd{V}
+$$
+or, using the relative coordinates,
+$$
+\mathbf g =\begin{pmatrix} g_{x}\\g_{y}\\g_{z} \end{pmatrix} = f\rho \int_{X_1}^{X_2} \int_{Y_1}^{Y_2} \int_{Z_1}^{Z_2} \frac{ 1 }{ (x^2+y^2+z^2)^{3/2} } \begin{pmatrix} x\\y\\z \end{pmatrix} \,\mathrm dz\,\mathrm dy\,\mathrm dx.
+$$
+Since gravimetric measurements are primarily sensitive to the vertical component, we initially restrict the derivation to
+$$
+g_z= f\rho \int_{X_1}^{X_2} \int_{Y_1}^{Y_2} \int_{Z_1}^{Z_2} \frac{z}{(x^2+y^2+z^2)^{3/2}} \,\mathrm dz\,\mathrm dy\,\mathrm dx.
+$$
+
+## Evaluation of the first integral
+
+We start with the integration with respect to $z$.
+Noting that
+$$
+\frac{\partial}{\partial z} \frac{1}{\sqrt{x^2+y^2+z^2}} = -\frac{z}{(x^2+y^2+z^2)^{3/2}},
+$$
+we immediately obtain
+$$
+\int\frac{z}{(x^2+y^2+z^2)^{3/2}} \,\mathrm dz = -\frac{1}{\sqrt{x^2+y^2+z^2}} + C.
+$$
+Consequently,
+$$
+g_z=-f\rho \int_{X_1}^{X_2} \int_{Y_1}^{Y_2} \left[ \frac{1}{\sqrt{x^2+y^2+z^2}} \right]_{Z_1}^{Z_2} \,\mathrm dy\,\mathrm dx.
+$$
+This reduces the original volume integral to the difference between two surface integrals.
+**Physical interpretation:** The vertical gravitational attraction of a homogeneous prism can be expressed in terms of integrals over its top and bottom faces. Its four vertical faces do not explicitly contribute to this representation.
+
+## Evaluation of the second integral
+
+We now integrate with respect to $y$. Making use of the standard integral
+$$
+\int\frac{\mathrm dy}{\sqrt{y^2+a^2}} = \ln\left(y+\sqrt{y^2+a^2}\right)+C,
+$$
+with
+$$
+a^{2} = x^{2}+z^{2},
+$$
+we obtain
+$$
+\int\frac{1}{\sqrt{x^2+y^2+z^2}} \,\mathrm dy = \ln(y+r) + C.
+$$
+Thus,
+$$
+g_z=-f\rho \int_{X_1}^{X_2} \left[ \left[ \ln(y+r) \right]_{Y_1}^{Y_2} \right]_{Z_1}^{Z_2} \,\mathrm dx.
+$$
+It remains to evaluate the indefinite integral
+$$
+I=\int\ln(y+r)\,\mathrm dx.
+$$
+This is the mathematically most interesting part of the derivation.
+
+## Evaluation of the third integral
+### Integration by parts
+Using integration by parts,
+$$
+\int u\,\mathrm dv=uv\, - \int v\,\mathrm du,
+$$
+with
+$$
+u = \ln(y+r),\qquad \mathrm dv=\mathrm dx,
+$$
+and noting that
+$$
+\frac{\partial r}{\partial x}=\frac{x}{r},
+$$
+we find
+$$
+\mathrm du=\frac{x}{r(y+r)}\,\mathrm dx.
+$$
+Therefore,
+$$
+I=x\ln(y+r) -\int\frac{x^2}{r(y+r)}\,\mathrm dx.
+$$
+### Rearrangement of the integrand
+Using the identity
+$$
+x^{2} = r^{2} - y^{2} - z^{2}
+$$
+we can write
+$$
+x^2=(r-y)(r+y)-z^2.
+$$
+Substitution gives
+$$
+\begin{aligned} \frac{x^2}{r(y+r)} &=\frac{(r-y)(r+y)-z^2}{r(y+r)}\\[4pt] &=\frac{r-y}{r} -\frac{z^2}{r(y+r)}\\[4pt] &=1-\frac{y}{r} -\frac{z^2}{r(y+r)}. \end{aligned}
+$$
+
+Consequently,
+$$
+\begin{aligned} I={}&x\ln(y+r)-x\\ &+y\int\frac{\mathrm dx}{r}\\ &+z^2\int\frac{\mathrm dx}{r(y+r)}. \end{aligned}
+$$
+The first remaining integral is again a standard logarithmic integral:
+$$
+\int\frac{\mathrm dx}{r}=\ln(x+r).
+$$
+Hence,
+$$
+\begin{aligned} I={}&x\ln(y+r)+y\ln(x+r)-x\\ &+z^2\int\frac{\mathrm dx}{r(y+r)}. \end{aligned}
+$$
+### The remaining integral
+We are left with
+$$
+J=\int\frac{\mathrm dx}{r(y+r)}.
+$$
+For generic nonzero coordinates, we rationalize the denominator:
+$$
+\begin{aligned} \frac{1}{r(y+r)} &=\frac{r-y}{r(r^2-y^2)}\\[4pt] &=\frac{r-y}{r(x^2+z^2)}\\[4pt] &=\frac{1}{x^2+z^2} -\frac{y}{r(x^2+z^2)}. \end{aligned}
+$$
+Therefore,
+$$
+J= \int\frac{\mathrm dx}{x^2+z^2} -y\int\frac{\mathrm dx}{r(x^2+z^2)}.
+$$
+The first term is elementary:
+$$
+\int\frac{\mathrm dx}{x^2+z^2} = \frac{1}{z}\arctan\left(\frac{x}{z}\right).
+$$
+For the second term, we make use of the identity
+$$
+\frac{\partial}{\partial x} \arctan\left(\frac{xy}{zr}\right) = \frac{yz}{r(x^2+z^2)}.
+$$
+This identity can be verified directly by differentiation using the chain rule.
+
+```{python}
+import sympy as sp
+x, y, z, r = sp.symbols('x y z r', real=True)
+u = x * y / z / r
+sp.diff(sp.atan(u).subs(r, sp.sqrt(x**2 + y**2 + z**2)), x).simplify()
+```
+
+We thus obtain
+$$
+J= \frac{1}{z} \left[ \arctan\left(\frac{x}{z}\right) -\arctan\left(\frac{xy}{zr}\right) \right]+C.
+$$
+Substituting this expression into the result of integration by parts yields
+$$
+\begin{aligned} I={}&x\ln(y+r)+y\ln(x+r)\\ &-z\arctan\left(\frac{xy}{zr}\right)\\ &+z\arctan\left(\frac{x}{z}\right)-x+C. \end{aligned}
+$$
+
+## Introduction of the gravitational kernel
+
+The last two terms of the antiderivative,
+$$
+z\arctan\left(\frac{x}{z}\right)-x,
+$$
+are independent of $y$. They therefore cancel when evaluating the difference between the upper and lower integration limits in the $y$-direction.
+
+We can consequently introduce the reduced kernel function
+$$
+{ F_z(x,y,z)= x\ln(y+r)+y\ln(x+r) -z\arctan\left(\frac{xy}{zr}\right) }
+$$
+with
+$$
+r=\sqrt{x^2+y^2+z^2}.
+$$
+The kernel satisfies
+$$
+\frac{\partial^2 F_z}{\partial x\,\partial y} = \frac{1}{r}
+$$
+and, consequently,
+$$
+\frac{\partial^3 F_z} {\partial x\,\partial y\,\partial z} = -\frac{z}{r^3}.
+$$
+
+## Evaluation at the eight corners
+
+The vertical gravitational attraction can now be written as
+$$
+g_z= -f\rho \left[ \left[ \left[ F_z(x,y,z) \right]_{X_1}^{X_2} \right]_{Y_1}^{Y_2} \right]_{Z_1}^{Z_2}.
+$$
+
+Introducing three summation indices $i,j,k\in\{1,2\}$, we obtain
+$$
+g_z= f\rho \sum_{i=1}^{2} \sum_{j=1}^{2} \sum_{k=1}^{2} (-1)^{i+j+k} F_z(X_i,Y_j,Z_k).
+$$
+With
+$$
+r_{ijk}=\sqrt{X_i^2+Y_j^2+Z_k^2},
+$$
+the final expression reads
+$$
+\begin{aligned} g_z = f\rho \sum_{i=1}^{2} \sum_{j=1}^{2} \sum_{k=1}^{2} (-1)^{i+j+k} \Bigg[ &X_i\ln(Y_j+r_{ijk})\\ +{}&Y_j\ln(X_i+r_{ijk})\\ -{}&Z_k\arctan\left( \frac{X_iY_j}{Z_kr_{ijk}} \right) \Bigg]. \end{aligned}
+$$
+This is the classical rectangular-prism formula used in geophysical gravity modelling.
+
+## Generalization to all three components
+
+Due to the symmetry of the rectangular prism, the horizontal components can be obtained by cyclic permutation of the coordinates.
+
+Define
+$$
+\begin{aligned} F_x(x,y,z)={}& y\ln(z+r)+z\ln(y+r)\\ &-x\arctan\left(\frac{yz}{xr}\right), \\[8pt] F_y(x,y,z)={}& z\ln(x+r)+x\ln(z+r)\\ &-y\arctan\left(\frac{zx}{yr}\right), \\[8pt] F_z(x,y,z)={}& x\ln(y+r)+y\ln(x+r)\\ &-z\arctan\left(\frac{xy}{zr}\right). \end{aligned}
+$$
+
+The complete gravitational acceleration vector is then given by
+$$
+\mathbf g = f\rho \sum_{i,j,k=1}^{2} (-1)^{i+j+k} \begin{pmatrix} F_x(X_i,Y_j,Z_k)\\ F_y(X_i,Y_j,Z_k)\\ F_z(X_i,Y_j,Z_k) \end{pmatrix}.
+$$
+
+## Application to 3-D gravity modelling
+
+Consider a subsurface model consisting of  $N$ rectangular prisms with individual density contrasts $\Delta\rho_p$.
+
+By the principle of superposition,
+$$
+g_z(\mathbf r_q)= f\sum_{p=1}^{N}\Delta\rho_p \sum_{i,j,k=1}^{2} (-1)^{i+j+k} F_z(X_i^{qp},Y_j^{qp},Z_k^{qp}).
+$$
+
+For $M$ observation points, this can be expressed as a linear forward problem,
+$$
+\mathbf d=\mathbf A\mathbf m,
+$$
+where
+$$
+\mathbf m= \begin{pmatrix} \Delta\rho_1\\ \vdots\\ \Delta\rho_N \end{pmatrix}
+$$
+and the elements of the sensitivity matrix are
+$$
+A_{qp}= f\sum_{i,j,k=1}^{2} (-1)^{i+j+k} F_z(X_i^{qp},Y_j^{qp},Z_k^{qp}).
+$$
+The matrix element $A_{qp}$ represents the vertical gravitational attraction at observation point $q$ due to prism $p$ of unit density contrast.
+
+Since the forward problem is linear in density, the sensitivity matrix is independent of the model parameters:
+$$
+\mathbf J= \frac{\partial\mathbf d}{\partial\mathbf m} =\mathbf A.
+$$
+```{python}
+import numpy as np
+from itertools import product
+
+G = 6.67430e-11
+
+
+def gravity_prism(xlim, ylim, zlim, rho):
+    """
+    Gravitational acceleration of a homogeneous rectangular
+    prism evaluated at the origin.
+
+    Parameters
+    ----------
+    xlim, ylim, zlim : tuple of float
+        Lower and upper prism boundaries in metres.
+    rho : float
+        Density or density contrast in kg/m³.
+
+    Returns
+    -------
+    g : ndarray, shape (3,)
+        Gravitational acceleration (gx, gy, gz) in m/s².
+    """
+
+    def kernel(x, y, z, r):
+
+        a = x * np.log(y + r) if x != 0 else 0.0
+        b = y * np.log(x + r) if y != 0 else 0.0
+        c = z * np.arctan(x * y / (z * r)) if z != 0 else 0.0
+
+        return a + b - c
+
+    g = np.zeros(3)
+
+    for i, j, k in product(range(2), repeat=3):
+
+        x = xlim[i]
+        y = ylim[j]
+        z = zlim[k]
+
+        r = np.sqrt(x**2 + y**2 + z**2)
+
+        sign = (-1)**(i + j + k)
+
+        g += sign * np.array([
+            kernel(y, z, x, r),
+            kernel(z, x, y, r),
+            kernel(x, y, z, r)
+        ])
+
+    return G * rho * g
+```
+
+### Example
+
+```{python}
+g = gravity_prism(
+    xlim=(-50, -10),
+    ylim=(-50, -10),
+    zlim=(20, 70),
+    rho=500
+)
+
+print("g [m/s²]:", g)
+print("g [mGal]:", g * 1e5)
+```
+
+## Remarks on the numerical implementation
+
+Although the analytical expression is exact, its numerical evaluation requires some care.
+
+- Logarithmic singularities: Expressions such as $0\ln(0)$ must be evaluated using their appropriate limiting values.
+- Arctangent branches: The ordinary two-argument `atan2` function is not a generally valid replacement for the arctangent of the quotient. A suitably modified arctangent should be used.
+- Cancellation errors: At large observation distances, the eight corner terms can be individually much larger than their sum, leading to loss of numerical precision.
+- Coordinate conventions: The derivation above uses a downward-positive $z$-axis. Libraries such as `Harmonica` use upward-positive coordinates while reporting $g_z$ as the downward component of gravitational acceleration.

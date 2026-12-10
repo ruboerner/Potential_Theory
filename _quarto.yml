@@ -44,6 +44,7 @@ book:
         - hilbert_implementation.qmd
     - part: "Three-dimensional problems"
       chapters:
+      - prism.qmd
       - three-dimensional-problems.qmd
     - part: "Dipole potential"
       chapters:
