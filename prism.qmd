@@ -6,12 +6,31 @@ jupyter: python3
 The gravitational attraction of a homogeneous rectangular prism is one of the fundamental analytical solutions in gravity modelling. It is particularly important for discretizing three-dimensional density distributions into rectangular cells, calculating terrain corrections, and constructing sensitivity matrices for gravity inversion.
 
 The derivation starts from Newton's law of gravitation and leads to a closed-form expression involving logarithms and inverse trigonometric functions. The key mathematical insight is that the original volume integral can be reduced to an alternating sum of contributions evaluated at the eight corners of the prism.
+
 ## Geometry and coordinate system
 
 We consider a rectangular prism of constant density $\rho$, occupying the volume
+
+::: {.columns}
+
+::: {.column width="70%"} 
+
+
 $$
 \Omega = [x_{1}, x_{2}] \times [y_{1},y_{2}] \times [z_{1},z_{2}].
 $$
+
+:::
+
+::: {.column width="30%"}
+
+![](images/prism_3d.excalidraw.svg){width="160px"}
+
+:::
+
+:::
+
+
 Let the observation point be
 $$
 \mathbf{r}_{0} = (x_{0}, y_{0}, z_{0})
@@ -126,6 +145,7 @@ Therefore,
 $$
 I=x\ln(y+r) -\int\frac{x^2}{r(y+r)}\,\mathrm dx.
 $$
+
 ### Rearrangement of the integrand
 Using the identity
 $$
@@ -152,12 +172,13 @@ Hence,
 $$
 \begin{aligned} I={}&x\ln(y+r)+y\ln(x+r)-x\\ &+z^2\int\frac{\mathrm dx}{r(y+r)}. \end{aligned}
 $$
+
 ### The remaining integral
 We are left with
 $$
 J=\int\frac{\mathrm dx}{r(y+r)}.
 $$
-For generic nonzero coordinates, we rationalize the denominator:
+For generic nonzero coordinates, we simplify the denominator:
 $$
 \begin{aligned} \frac{1}{r(y+r)} &=\frac{r-y}{r(r^2-y^2)}\\[4pt] &=\frac{r-y}{r(x^2+z^2)}\\[4pt] &=\frac{1}{x^2+z^2} -\frac{y}{r(x^2+z^2)}. \end{aligned}
 $$
@@ -175,9 +196,12 @@ $$
 $$
 This identity can be verified directly by differentiation using the chain rule.
 
+We make use of `SymPy`:
+
 ```{python}
 import sympy as sp
-x, y, z, r = sp.symbols('x y z r', real=True)
+x, y, z = sp.symbols('x y z', real=True)
+r = sp.symbols('r', positive=True, real=True)
 u = x * y / z / r
 sp.diff(sp.atan(u).subs(r, sp.sqrt(x**2 + y**2 + z**2)), x).simplify()
 ```
@@ -215,6 +239,23 @@ and, consequently,
 $$
 \frac{\partial^3 F_z} {\partial x\,\partial y\,\partial z} = -\frac{z}{r^3}.
 $$
+
+Check:
+
+```{python}
+Fz = x * sp.log(y + sp.sqrt(x**2 + y**2 + z**2)) \
+    + y * sp.log(x + sp.sqrt(x**2 + y**2 + z**2)) \
+    - z * sp.atan(x * y / z / sp.sqrt(x**2 + y**2 + z**2))
+dFzdx = sp.diff(Fz, x)
+dFzdx = sp.together(dFzdx)
+dFzdx = sp.radsimp(dFzdx)
+dFzdx = sp.cancel(dFzdx)
+dFzdx = sp.simplify(dFzdx)
+dFzdxdy = sp.diff(dFzdx, y).simplify()
+dFzdxdydz = sp.diff(dFzdxdy, z).subs(sp.sqrt(x**2 + y**2 + z**2), r)
+dFzdxdydz
+```
+
 
 ## Evaluation at the eight corners
 
